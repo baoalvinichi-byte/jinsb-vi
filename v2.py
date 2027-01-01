@@ -1,5 +1,5 @@
 """JinSB VI v2. Parse only. Never execute remote packages."""
-import json, hashlib, zipfile, tempfile, re, itertools
+import json, hashlib, zipfile, tempfile, re
 from pathlib import Path
 import tree_sitter as ts, tree_sitter_javascript as js
 from pypinyin import lazy_pinyin
@@ -31,7 +31,7 @@ def adapt(source,maps):
         todo.extend(node.named_children)
     check(spans,'No preference reader')
     for i,j in sorted(spans,reverse=True): data=data[:i]+name.encode()+data[j:]
-    helper='\nfunction '+name+'(key){var v=pref(key);if(typeof v!=="string")return v;switch(key){'
+    helper='\nfunction '+name+'(key){var v=pref(...arguments);if(typeof v!=="string")return v;switch(key){'
     for key,opts in maps.items():
         helper+='case '+dumps(key)+':switch(v){'
         for vi,original in opts.items():
@@ -112,8 +112,22 @@ def build(z):
     prev={p['id']:p for p in old['packages']}
     for code,value in read('terms-vi.json').items():
         if code.startswith('@'):sync.REVIEWED[tuple(code[1:].split('|'))]=value
-    doc,state=sync.merge(old,source,read('source-state.json'))
+    # Share translations across runs. Retry new catalog text by sentence
+    # when the first translation contains untranslated names.
     cache=read('vi-memory.json') if Path('vi-memory.json').exists() else {}
+    orig=sync.translate
+    def translate_catalog(text):
+        if text in cache:return cache[text]
+        try: return orig(text)
+        except ValueError:
+            batch({text},cache)
+            return cache[text]
+    sync.translate=translate_catalog
+    try:
+        comparison=dict(old,packages=[dict(x,version=re.sub(r'-vi2(?:\.\d+)?$','',x['version'])) if x['file'].startswith(URL+'vi2/') else x for x in old['packages']])
+        doc,state=sync.merge(comparison,source,read('source-state.json'))
+    finally:
+        sync.translate=orig
     cache.update({k:v for k,v in read('terms-vi.json').items() if not k.startswith('@')})
     OUT.mkdir(exist_ok=True)
     pending=[]
@@ -132,17 +146,29 @@ def build(z):
         p=json.loads(data)
         check(p['id']==key and p['version']==q['version'],key)
         q['version']+='-vi2'
+        last=prev.get(key,{}).get('version','')
+        if last.startswith(q['version']+'.') and last[len(q['version'])+1:].isdigit():
+            q['version']=last
         pending.append((p,q))
         labels.update(text_items(p))
     check(len(pending)>=len(doc['packages'])*0.90,'Too many invalid packages')
     batch(labels,cache)
     for p,q in pending:
         data=localize(p,q,cache)
+        old_row=prev.get(q['id'],{})
+        if old_row.get('version')==q['version'] and sha(data)!=old_row.get('sha256'):
+            label,_,revision=q['version'].partition('-vi2')
+            q['version']=label+'-vi2.'+str(int(revision.lstrip('.') or '0')+1)
+            p['version']=q['version']
+            data=(json.dumps(p,ensure_ascii=False,separators=(',',':'))+'\n').encode()
         check(len(data)<=2097152,q['id'])
         h=sha(data)
         dest=OUT/(h+'.json')
         if not dest.exists():dest.write_bytes(data)
-        check(sha(dest.read_bytes())==h,'Output checksum')
+        saved=dest.read_bytes()
+        check(sha(saved)==h,'Output checksum')
+        parsed=json.loads(saved)
+        check(parsed['id']==q['id'] and parsed['version']==q['version'],'Wrong package')
         q.update(file=URL+dest.as_posix(),sha256=h)
     print('V2:',len(pending),'Chờ nguồn sửa:',len(issues),'Cài đặt:',sum(len(p.get('prefs',[]))for p,q in pending))
     write('vi-memory.json',dict(sorted(cache.items())))
