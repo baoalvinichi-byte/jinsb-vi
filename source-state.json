@@ -185,9 +185,15 @@
   "name": "2721c7e2fd04facb433c58a7",
   "section": "1179df9849a7454d3d231bc6"
  },
+ "com.abs571.fanhuadate": {
+  "author": "d2f3ef6c2ac2b4319aa34a33",
+  "description": "c14e03c96df8d7ae16ba9c64",
+  "name": "4b5cc3330ea9563f7ba064d5",
+  "section": "15679f313c159588f667f457"
+ },
  "com.abs571.iconisland": {
   "author": "5fa6e8508fb9cfd5814f1401",
-  "description": "8c97844936c112c25efd023b",
+  "description": "fbe1062a762f2a07208d083a",
   "name": "cb03f67c41248a31c81d98f0",
   "section": "794f9060dafff93036e0084b"
  },
@@ -523,7 +529,7 @@
  },
  "com.anitime.lockscreen": {
   "author": "c6b1a47d2bcb3c6ed6d85294",
-  "description": "055b9bc79c86d8c758344bfe",
+  "description": "f5cc656f3027ffa57799fe35",
   "name": "de6b5d98f69f6af7c82ca139",
   "section": "15679f313c159588f667f457"
  },
@@ -685,7 +691,7 @@
  },
  "com.custom.sidedock": {
   "author": "2b51d2c21d0ec755aadb9fa7",
-  "description": "e4b5b7149a4313f1311703bd",
+  "description": "19690122c1c1e9efbcb8f234",
   "name": "b7d12dce612dfde177ec339c",
   "section": "6c3555dbc07ab34138e0b345"
  },
@@ -805,7 +811,7 @@
  },
  "com.ginsu.analog": {
   "author": "32de9984b8afbca576d219f1",
-  "description": "2fe91087bcf92096f51bdb97",
+  "description": "e237907d3c6748dc03fe29d7",
   "name": "7d6dbdb65f6d6c57c3eb435f",
   "section": "15679f313c159588f667f457"
  },
@@ -823,7 +829,7 @@
  },
  "com.ginsu.dodo": {
   "author": "32de9984b8afbca576d219f1",
-  "description": "f45cd0129c349448c3c888ff",
+  "description": "b1f1613affe59625d78dd921",
   "name": "222661862b3e5347d1946d04",
   "section": "15679f313c159588f667f457"
  },
@@ -1081,7 +1087,7 @@
  },
  "com.houdini27.lockscreenx": {
   "author": "d4f71e3c5aab39ba763a3ea4",
-  "description": "68eaf8c700bb425d02d0b30b",
+  "description": "0d1c42ef3dd3012b8db3cec2",
   "name": "d9061b0eeefd4b62c727cd3e",
   "section": "15679f313c159588f667f457"
  },
@@ -1255,7 +1261,7 @@
  },
  "com.jbjfnb666.dualclock": {
   "author": "bb5dddb6bf5459376a75e239",
-  "description": "87a9bd273146ebfc4b8d1074",
+  "description": "8722a44f077cb11cff57c185",
   "name": "d5a97453896f62361a290597",
   "section": "15679f313c159588f667f457"
  },
@@ -1267,7 +1273,7 @@
  },
  "com.jbjfnb666.events": {
   "author": "bb5dddb6bf5459376a75e239",
-  "description": "cdfe98e6a4502234b1469761",
+  "description": "5a40aa65209f0f1c714281f4",
   "name": "ff09b230c52ba3a707d2b67a",
   "section": "15679f313c159588f667f457"
  },
@@ -1297,7 +1303,7 @@
  },
  "com.jbjfnb666.glow": {
   "author": "bb5dddb6bf5459376a75e239",
-  "description": "8552af56d0e701771f845138",
+  "description": "d36eaca27150c66448ef53df",
   "name": "198df0704c4dc0b0203c2a38",
   "section": "15679f313c159588f667f457"
  },
@@ -1315,7 +1321,7 @@
  },
  "com.jbjfnb666.legibilly": {
   "author": "bb5dddb6bf5459376a75e239",
-  "description": "790de34759bf88bd40e7fa6e",
+  "description": "f055f68ce6d9d27468e885b7",
   "name": "d6ec6b3fc8291c7591861cae",
   "section": "15679f313c159588f667f457"
  },
@@ -1549,7 +1555,7 @@
  },
  "com.jxyytf.zeppelin": {
   "author": "56b30e573b7632472ff64e6b",
-  "description": "9a9042d0d088d98ea5868f28",
+  "description": "43fa58629e9de87055618e31",
   "name": "fd6cd7abe6ed3cb040431295",
   "section": "794f9060dafff93036e0084b"
  },
@@ -1609,7 +1615,7 @@
  },
  "com.lober26.anitime": {
   "author": "2529dee3bbebead91fa3237a",
-  "description": "9af8d995ab74ca7fe81715de",
+  "description": "c2246582d12f7d309ea30db0",
   "name": "276525fa9766d5619bb8e51d",
   "section": "15679f313c159588f667f457"
  },
@@ -1969,7 +1975,7 @@
  },
  "com.mrp0tat00.timemover": {
   "author": "3371bdf72cb0673425f03df5",
-  "description": "57598d9f7fe96c181307598e",
+  "description": "5657463b41684d714e091642",
   "name": "c47f93a1cb9b9f2cd7de837f",
   "section": "15679f313c159588f667f457"
  },
@@ -2143,7 +2149,7 @@
  },
  "com.skylo.lunajin": {
   "author": "5b1c20aaf86d8b59e1750398",
-  "description": "cc580c821d8ad1f8ec974f98",
+  "description": "035af0bf23a81aae22db05c1",
   "name": "10d4871969e9950e53add31e",
   "section": "15679f313c159588f667f457"
  },
@@ -2227,7 +2233,7 @@
  },
  "com.tr3tol.flexclock.jinsb": {
   "author": "472d9d6587a29dc050ad1327",
-  "description": "c1421eb7b20693938a7210de",
+  "description": "f0cf95851cb492ef31483f14",
   "name": "72778950886a43c6c6ec8e07",
   "section": "15679f313c159588f667f457"
  },
@@ -2569,7 +2575,7 @@
  },
  "fr.perso.horloge": {
   "author": "8bfeed89f12b48db82b0df7b",
-  "description": "b1e4a3cb1a3deb6da9921301",
+  "description": "6d1003a67f3bf07a71504fd2",
   "name": "54699dab1134e9fb3c84405a",
   "section": "15679f313c159588f667f457"
  },
@@ -2623,7 +2629,7 @@
  },
  "hvrizxn.animeclock": {
   "author": "59a32dc4e270b2b24edf387e",
-  "description": "72b5be462549f0670cb34b58",
+  "description": "a7857865b9a007e27b4ec886",
   "name": "63a7ae96aba45b9ed00e06ba",
   "section": "15679f313c159588f667f457"
  },
@@ -2719,7 +2725,7 @@
  },
  "io.github.mattisklein.dawn.display": {
   "author": "1592802c454ba70988cdbc3c",
-  "description": "ebe9324a6301398dc95d5a3e",
+  "description": "78d83fc66eecada923d5f0f9",
   "name": "d80e00f4502bcf1e7fa3b0cd",
   "section": "15679f313c159588f667f457"
  },
@@ -2761,7 +2767,7 @@
  },
  "local.clockline.time": {
   "author": "704c3d34ee62b19c53de0c0c",
-  "description": "b308bdf26c448f833f9cb480",
+  "description": "f562f4bee02df2ea6f369cec",
   "name": "a31c3022718ffcdc71c5eb0d",
   "section": "15679f313c159588f667f457"
  },
@@ -2797,7 +2803,7 @@
  },
  "my.source.islandlyrics": {
   "author": "bc09906c846bf3721665e15b",
-  "description": "02dfc5b8fed9bd30c189b6ca",
+  "description": "2462c83ec053a5ae5b204ad3",
   "name": "77961e06bc820578a2562b76",
   "section": "794f9060dafff93036e0084b"
  },
