@@ -1,0 +1,51 @@
+{
+  "repoName": "Bảo Alvinichi · Cyanide tiếng Việt",
+  "author": "Bảo Alvinichi · MinePlayer16",
+  "tweaks": [
+    {
+      "id": "lightsaber.hide-dock",
+      "version": "1.0.5",
+      "author": "@MinePlayer16",
+      "symbol": "dock.rectangle",
+      "scriptURL": "https://raw.githubusercontent.com/MinePlayer16/MinePlayer16.github.io/refs/heads/main/tweaks/hide_dock.js",
+      "name": "Ẩn Dock",
+      "description": "Ẩn cả nền và biểu tượng trên Dock. Hãy chuyển các biểu tượng ra Màn hình chính trước khi áp dụng. Khởi động lại SpringBoard để khôi phục."
+    },
+    {
+      "id": "lightsaber.hide-homebar",
+      "version": "1.0.2",
+      "author": "0xjohnny",
+      "symbol": "line.3.horizontal",
+      "scriptURL": "https://raw.githubusercontent.com/MinePlayer16/MinePlayer16.github.io/refs/heads/main/tweaks/hide_homebar.js",
+      "name": "Ẩn thanh Home",
+      "description": "Ẩn thanh Home ở cạnh dưới màn hình. Sau khi áp dụng, hãy khởi động lại SpringBoard để làm mới bộ nhớ đệm giao diện."
+    },
+    {
+      "id": "lightsaber.dock-color",
+      "version": "1.0.0",
+      "author": "@MinePlayer16",
+      "symbol": "paintpalette.fill",
+      "scriptURL": "https://raw.githubusercontent.com/MinePlayer16/MinePlayer16.github.io/refs/heads/main/tweaks/dock_color.js",
+      "name": "Màu nền Dock",
+      "description": "Chọn màu nền cho Dock. Hỗ trợ iOS 26 trở xuống."
+    },
+    {
+      "id": "lightsaber.hide-search-pill",
+      "version": "1.0.6",
+      "author": "@MinePlayer16",
+      "symbol": "magnifyingglass",
+      "scriptURL": "https://raw.githubusercontent.com/MinePlayer16/MinePlayer16.github.io/refs/heads/main/tweaks/hide_searchpill.js",
+      "name": "Ẩn nút Tìm kiếm",
+      "description": "Ẩn nút Tìm kiếm trên Màn hình chính. Tác giả mới thử trên iOS 18 trở xuống."
+    },
+    {
+      "id": "lightsaber.floating-icons",
+      "version": "1.0.1",
+      "author": "@MinePlayer16",
+      "symbol": "wind",
+      "scriptURL": "https://raw.githubusercontent.com/MinePlayer16/MinePlayer16.github.io/refs/heads/main/tweaks/floating_icons.js",
+      "name": "Biểu tượng lơ lửng",
+      "description": "Tạo hiệu ứng lơ lửng nhẹ cho biểu tượng trên Màn hình chính và Dock. Có thể chỉnh chuyển động, góc xoay và kích thước."
+    }
+  ]
+}
