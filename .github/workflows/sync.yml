@@ -1,0 +1,39 @@
+name: JinSB tiếng Việt
+on:
+  schedule:
+    - cron: '17 5,11,17,23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sync.yml', 'sync.py']
+permissions:
+  contents: write
+concurrency: jinsb-vi-sync
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Đồng bộ và Việt hóa danh mục
+        run: python sync.py
+      - name: Cập nhật nguồn JinSB nếu có thay đổi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- repo.json source-state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Cập nhật danh mục JinSB tiếng Việt'
+          gh auth setup-git
+          git push origin HEAD:main
+      - name: Thử dịch câu mẫu khi cài đặt hoặc chạy thủ công
+        if: github.event_name != 'schedule'
+        run: |
+          python -c 'import sync; print(sync.translate("在锁定屏幕上显示天气和日期。"))'
