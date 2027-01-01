@@ -1,0 +1,2906 @@
+{
+ "aoiw.dockalpha": {
+  "author": "5342c6a6f6c992a564661d2f",
+  "description": "21b732ac5f7250edef4b804c",
+  "name": "014c6bdeedaa5329afbf306e",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "aoiw.duohome": {
+  "author": "5342c6a6f6c992a564661d2f",
+  "description": "967395117850f1bbf217fb09",
+  "name": "a753eeed646ea16b72ccce68",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "aoiw.dynamicisland": {
+  "author": "5342c6a6f6c992a564661d2f",
+  "description": "2365e6ed70dc14e0054357ca",
+  "name": "581db7ee3bc75f92d19fdc92",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "aoiw.labelalpha": {
+  "author": "5342c6a6f6c992a564661d2f",
+  "description": "e38fb237d65b74998d3930eb",
+  "name": "1dd0e1600ccfbfc104abf33c",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "aoiw.snowfall": {
+  "author": "5342c6a6f6c992a564661d2f",
+  "description": "ae2d212605542bae3d2ea8f7",
+  "name": "4e26e3962cfbd3d8bd6e6559",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "be.kobe.clearfolders": {
+  "author": "90ec147a86bd5379f642f643",
+  "description": "4f04085d9badcb838718bd3f",
+  "name": "d6329f68b893834421f919c8",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "br.tweak.nobetabanner": {
+  "author": "9d315235eee70f927152d917",
+  "description": "9074452fd6e5eed11f466836",
+  "name": "7d96fe6c9b2d62cfe994d8f9",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "cn.animspeed.jinsb": {
+  "author": "8c4fd8b2c24ffcc223dbf090",
+  "description": "967772a63d3f8aac4417795f",
+  "name": "f4f7a37aeaffee7f7562942d",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "cn.chunqing.jinsb": {
+  "author": "44329d6275d00ef156599cd0",
+  "description": "adab949e589dc03c59c4a3c3",
+  "name": "c107fad5db5affcdaf4b91e9",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "cn.glasser.jinsb": {
+  "author": "aaf3ce387aa209916035015d",
+  "description": "1e242c79a5f37d8ca859db24",
+  "name": "438b560161d59ec51a39a0c7",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "cn.hidesn.jinsb": {
+  "author": "511edad815c5f3dd2ff1aec8",
+  "description": "88430d7e69f02cc0f365a03e",
+  "name": "b6b1e7bd1425056a8b2ed0d4",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "cn.llld.ldd": {
+  "author": "1ada95f2da7de1f10f826290",
+  "description": "4b665ea46556e67f8ac5dcc3",
+  "name": "6ad2061bf5f002fdfc9c87a0",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "cn.metalhud.jinsb": {
+  "author": "8c4fd8b2c24ffcc223dbf090",
+  "description": "fa32e08b09d586c6d5015d03",
+  "name": "abb694db16837f0c45674fa9",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "cn.nodim.jinsb": {
+  "author": "8c4fd8b2c24ffcc223dbf090",
+  "description": "cc28c56bdf1d1085a4591941",
+  "name": "f9bee5571a8e88943076e262",
+  "section": "15679f313c159588f667f457"
+ },
+ "cn.yy.antirevoke": {
+  "author": "c1de18d33b8f569af81c3696",
+  "description": "24f786a97afd7834f71320e2",
+  "name": "beb7db0e2ac6d1057661cfa7",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "cn.yy.ipadlogin": {
+  "author": "c1de18d33b8f569af81c3696",
+  "description": "4dd9fcc249c7444edfbc97bd",
+  "name": "2e700ea3b0da9bf5a637fd51",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "com.34306.cleardock": {
+  "author": "b985b1c861bcaa0f3282c194",
+  "description": "1286a43503dc95eab1da728a",
+  "name": "af18a4743a3476a15bbbde3c",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.34306.duobar": {
+  "author": "b985b1c861bcaa0f3282c194",
+  "description": "7831e1d7e94036cd955d45a6",
+  "name": "fe5e6f38d7df6caca26c3cd7",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.34306.dyyy-lite-mini": {
+  "author": "40f4f76e5757e9c138e544a5",
+  "description": "e26337ab898e5e8d4838e926",
+  "name": "01b393ac8bad683f18efdcc0",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.34306.fbpluslite": {
+  "author": "6e6da6020047dffb31e622c7",
+  "description": "0b195b5b4e8cee16b6711a30",
+  "name": "c659aea831962444e7fc82b6",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.34306.labelfade": {
+  "author": "b985b1c861bcaa0f3282c194",
+  "description": "950534f79a3b2221fba35092",
+  "name": "567dbee3ded565c7adc8d6e7",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.34306.lockhtml": {
+  "author": "56b30e573b7632472ff64e6b",
+  "description": "a6369d9f1e1d2b56fb7ff30c",
+  "name": "0aea482dfb92b714ed8b3fad",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.34306.nopagedots": {
+  "author": "b985b1c861bcaa0f3282c194",
+  "description": "da07d6ef412d5719e12cddc2",
+  "name": "2bae590f64736c1919d52291",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.34306.snow": {
+  "author": "b985b1c861bcaa0f3282c194",
+  "description": "7be8501d229f8283ab79c035",
+  "name": "8555da634d3971a8c5003691",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.34306.tiktoklite": {
+  "author": "b985b1c861bcaa0f3282c194",
+  "description": "a2f8baff205b9cd7c882248c",
+  "name": "4b44251145cc169bc56b6dbe",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.34306.videolockscreen": {
+  "author": "56b30e573b7632472ff64e6b",
+  "description": "0d7040e95a75114f3cdb8073",
+  "name": "f5475ecc6652e3a45471897c",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.34306.wechat-lite": {
+  "author": "0d018de5f8c9b42ba72858a1",
+  "description": "02beda7727c233caced0e23a",
+  "name": "99fc97ee518d3acb6d13faa6",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "com.34306.xlite": {
+  "author": "8c9a6dce5c4c283f84d6efc1",
+  "description": "225ad8abbd2b9f515f032450",
+  "name": "83bfd89cd1c8d2eed3072354",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.34306.youtubelite": {
+  "author": "c63084f8433e5885b0778ce6",
+  "description": "b60436c5bf6b42f6d9108bc1",
+  "name": "470c63e54fedb8ad108a2ddc",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.abox.wechatadblocker": {
+  "author": "9ee056f1ab5cc4193ade2623",
+  "description": "63fc4bae2469392a4da583e9",
+  "name": "64727a4be631db0651f8e8e8",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "com.abs571.clippa": {
+  "author": "5fa6e8508fb9cfd5814f1401",
+  "description": "1fcd6c785361229552c2d433",
+  "name": "2721c7e2fd04facb433c58a7",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.abs571.iconisland": {
+  "author": "5fa6e8508fb9cfd5814f1401",
+  "description": "8c97844936c112c25efd023b",
+  "name": "cb03f67c41248a31c81d98f0",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.alwaysshowdynamicisland": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "7cf9f9fa89035c9d0592de02",
+  "name": "22bedfa8e1782dd0a84632e1",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.applibraryfrosted": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "c99f8b478f9a73028a8b49cd",
+  "name": "e5c55759be585fdaed4de1c8",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.adnan120hz.ccblurrestore": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "e39ec0334624c5d432b1191c",
+  "name": "d189ce214d9b94c5b01a7892",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.adnan120hz.dockfrosted": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "2331f4cf4a39d6aede3bd0ce",
+  "name": "a02df0726e76b4862937a963",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.adnan120hz.dynamicislandcredits": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "a41f788bb9fd4a717d15ef63",
+  "name": "ce806f0fa4239c36d42b3b07",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislandcustomphoto": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "d68094486e4b35b37d3fb553",
+  "name": "d1fb976db76ba10ebbe9174c",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislanddemonslayer": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "6a60ee5f571c3eb23f47466d",
+  "name": "8f6f137632b4ce98a4cf781a",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislanddetectiveconan": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "98a2ca21a7022e8bc7e8b33c",
+  "name": "d0c2becbe752028bddde9275",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislanddoraemon": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "0ace5d5768c95c934ea2060c",
+  "name": "48ed3f47f3e87e7a31772c20",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislanddragonball": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "0a635666899a4ff9c82e2cee",
+  "name": "36a7d590e7e3f83a85466f3a",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislandjujutsukaisen": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "de29af888cc739ed703b838c",
+  "name": "85fb0dec82752a02d4436387",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislandnaruto": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "fd9116ef03e8e628fe559951",
+  "name": "a61b1ce2a1b91e6a30ef88e3",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislandonepiece": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "06a2c884e3f09a5dc1f0c805",
+  "name": "05f48ebd83e19416b8571f7d",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislandpokemon": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "5ed3de23d69e4f8b4cc53362",
+  "name": "6ca8fa1bd565bfc1d0d1e350",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislandshinchan": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "c5e32c21bb7c73e0ee7eac87",
+  "name": "5c4e1a724f24611418b48bee",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.dynamicislandupinipin": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "ed08a8e24c43545b7ef09998",
+  "name": "c8b2b9c78fab5313ecf3c33f",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.adnan120hz.notificationfrosted": {
+  "author": "268d0a76797051416d3df5eb",
+  "description": "c8914a6e111eabf185fab17a",
+  "name": "02760b038364ecd2cc038c37",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.afnas.badgehider": {
+  "author": "f3312c83beb4f35c9a0cc413",
+  "description": "53889a9eb499cc9e93b72b11",
+  "name": "aa8df4ef0b88dcfff084bd30",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.ajie.cask3.alipay": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "33b09194f06f1e2adc365fd4",
+  "name": "c0ed64b7244f948303ed9538",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.amap": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "16cbd8d5422057a43257db83",
+  "name": "db79961cc5308a3781507406",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.appstore": {
+  "author": "8148b768a0d743799d44d8b1",
+  "description": "548432ac683c4d734d104cc5",
+  "name": "eef32d06b57360e8d4abb9f9",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.baidu": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "8bdac8f2cc051d24fd3c0feb",
+  "name": "150a11541bcaa5fae944857d",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.bilibili": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "edcaeb5f7391162c3f3baa09",
+  "name": "1428c452a689af0106a2a492",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.douyin": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "d302b7d023e8f6fe6e2babdf",
+  "name": "09d8205b8c990ed7e9c93258",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.jd": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "731a7636327d4f425da66253",
+  "name": "91df0c247e1e9d61d724d047",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.mail": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "fc1ddc726f21ce6c6efd792f",
+  "name": "cd320ab13733c9462801435b",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.meituan": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "ca97eaf0faf9de36b6c3cee7",
+  "name": "fe323c8e3f917feb4eb03514",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.messages": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "5e9ad200af73d4fadea97e7a",
+  "name": "c4368001e1587c1f9f3ef699",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.music": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "33b1ce8616b702faa347d957",
+  "name": "e7c7676ab485653bff9c58f2",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.netease": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "581c9795d7cb2d155f0a42d3",
+  "name": "4f087b02c7a0dc23f9b0c22e",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.notes": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "6f52c10cd2d30c7a4cdd881f",
+  "name": "89bca80168299f762e6484f5",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.pinduoduo": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "4af7ea3ad9e4ea63375794df",
+  "name": "33d9830f9d076eebacc253b6",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.qq": {
+  "author": "8148b768a0d743799d44d8b1",
+  "description": "c46ba428ea51c18608212d66",
+  "name": "c053f41f60e4bb25fb5e50a2",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.qqmusic": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "31858eade02b9212c9ce3bad",
+  "name": "f0327c394e2e66c365471428",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.safari": {
+  "author": "8148b768a0d743799d44d8b1",
+  "description": "1729b8e0abfce2c1b1596201",
+  "name": "f4d617e7be11d51d0ddd8f5d",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.shortcuts": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "956f2689d761da991ba5fec9",
+  "name": "fc98107bf8eb1a10d15b5b21",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.taobao": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "9195e92f90e7033ed78a04a1",
+  "name": "4c5f81325fada2c6890d78b6",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.telegram": {
+  "author": "8148b768a0d743799d44d8b1",
+  "description": "bac817da80286729341e6849",
+  "name": "8b4ea669b3e2e05a7c92bf53",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.wechat": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "f2b8197b62a25e570d3ccd82",
+  "name": "5815d23bff6f7a2fd6f8c3b1",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.weibo": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "c4f5137c10462f4cb84d341e",
+  "name": "56766bc92bcdd9d4a1661afe",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.xianyu": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "eaa86fbdff98f713c37f163f",
+  "name": "a701c81fbf44e2e38c01c258",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.xiaohongshu": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "73ff04eaf8850dded987022a",
+  "name": "9003bf75973b63c6e6b0e520",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.youtube": {
+  "author": "8148b768a0d743799d44d8b1",
+  "description": "38197c0e85675e0b6c96dfd9",
+  "name": "1e1b37a3d8edc89f8ec1279f",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.cask3.zhihu": {
+  "author": "07b5e2a48e9fce1b1f075a80",
+  "description": "dcd12978b865c3c664377803",
+  "name": "a8635074585886693167504e",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.ajie.global120hz": {
+  "author": "d2f3ef6c2ac2b4319aa34a33",
+  "description": "8cb684d4ed4b2ebfc94dfaff",
+  "name": "c091eca971c212ccb32c56a1",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.ajie.islandexit": {
+  "author": "31d1f058b0de945318be1921",
+  "description": "8d86f18129162ae4dc285292",
+  "name": "1dd9c3121682cf58109b7b6d",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.ajie.nopaste": {
+  "author": "1815cbb3890fe29a60e58df5",
+  "description": "72ac5b8a582be5b018c0b7b7",
+  "name": "9813709a7f7986c739636414",
+  "section": "872a4e943eba24b8c5ccff10"
+ },
+ "com.alaaya.arcdock": {
+  "author": "c25dcfd461b983802bed2d15",
+  "description": "7dd3692db72e38ccc0fa49b6",
+  "name": "d2b0aba35991b0c55440d486",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.alaaya.dockmotion": {
+  "author": "c25dcfd461b983802bed2d15",
+  "description": "d815f3f904758865da94ff3a",
+  "name": "fe16ae360076971b36b643d4",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.alaaya.hidebar": {
+  "author": "c25dcfd461b983802bed2d15",
+  "description": "9036ca2a77f1cb1104636ce9",
+  "name": "6387206743b62d327d4a520c",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.alaaya.islandpets": {
+  "author": "c25dcfd461b983802bed2d15",
+  "description": "8e14c732060696fb8e2f815a",
+  "name": "b1b09b99d66d32e83cea06c9",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "com.alaaya.milkywaypro": {
+  "author": "c25dcfd461b983802bed2d15",
+  "description": "8cd2e4b81008f6896ef78e18",
+  "name": "73883154e4118d33e6fbbb8f",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.alaaya.switcherstyle": {
+  "author": "c25dcfd461b983802bed2d15",
+  "description": "547dc13962a12ccdf88847fd",
+  "name": "450d4718559a0ef7eb88d5eb",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.amania.islandoffset": {
+  "author": "9a632bf79889e0e43a297b54",
+  "description": "273928e1656cb60eb0dbd0f9",
+  "name": "fb68e309e34131df9eae0c5d",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.amania.videowallpaper": {
+  "author": "9a632bf79889e0e43a297b54",
+  "description": "5c3d5830b12441571269bb53",
+  "name": "8fd53e5baba9ff13d14040d6",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.anitime.lockscreen": {
+  "author": "c6b1a47d2bcb3c6ed6d85294",
+  "description": "055b9bc79c86d8c758344bfe",
+  "name": "de6b5d98f69f6af7c82ca139",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.artikus.neonboard.jinsb": {
+  "author": "ab14d088829d5d226111ff6a",
+  "description": "165574ba30abe3895b91bda6",
+  "name": "a006dfeee299a0bc35bf3dbe",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.atar13.vaon.jinsb": {
+  "author": "af5dc79dec07166931d866c4",
+  "description": "062afc21eedbc2707e76901b",
+  "name": "6db8b37475d3fda1573ac32c",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.belubruh123.velvet3.jinsb": {
+  "author": "a806b220d170c435ae6b80bd",
+  "description": "fd921f1b75b70ffc2c2333bc",
+  "name": "c5012b0d223958170609bc2b",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.blueskycrb.appdata": {
+  "author": "ae270eec26e6ef6ee11c19af",
+  "description": "e2e78900712b6968abc36b0a",
+  "name": "f3018e4b9b2c2eacc8161179",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.blueskycrb.appdata.app": {
+  "author": "155d93e3f55e9e25c0d09473",
+  "description": "d6c8794f3a2d70566070c075",
+  "name": "757ca3d8e80ac1e8a02c069a",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.boshao.wechatlite": {
+  "author": "8301b302ca9dd23d263d775d",
+  "description": "311ef45e2d1f9d16db76ab26",
+  "name": "092159396319954c2d19d9c5",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "com.bs.activador": {
+  "author": "f7bf6c78c7a36b9cdacf5348",
+  "description": "c4f81a5ad9665246f3cd3e8b",
+  "name": "7e14e517c38e6962a673c733",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.bs.appdatapanel": {
+  "author": "f7bf6c78c7a36b9cdacf5348",
+  "description": "819f76c95547d0ffda722aae",
+  "name": "7039c3367fa4ec9aeb0db584",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.bs.atajosensilencio": {
+  "author": "cd109a780afc461dec8ca7e1",
+  "description": "02d58eea04bb935bb5a1e74e",
+  "name": "7d203c4f818ec4dc992908b3",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.bs.capturasilenciosa": {
+  "author": "cd109a780afc461dec8ca7e1",
+  "description": "025288360335b94121dbff06",
+  "name": "a7ca268173215158c413a5a2",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.bs.ccrapido": {
+  "author": "cd109a780afc461dec8ca7e1",
+  "description": "6ea5e841e39d47d5e5eb51e6",
+  "name": "97e39be0c36406495c332bfc",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.bs.cerrartodo": {
+  "author": "cd109a780afc461dec8ca7e1",
+  "description": "ca3cf06b00c059b6a51f196f",
+  "name": "0683d6e6d6ece591bc8a6eac",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.bs.scrollauto": {
+  "author": "cd109a780afc461dec8ca7e1",
+  "description": "f03bffc13e9de3e34684a65a",
+  "name": "ff8d8bf681705b6c2dba7927",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.bs.sinavisopegar": {
+  "author": "cd109a780afc461dec8ca7e1",
+  "description": "3b93d74c1030115311621a60",
+  "name": "7e60397d4a073503d9a09b41",
+  "section": "872a4e943eba24b8c5ccff10"
+ },
+ "com.butterflycrusader.videowallpaper": {
+  "author": "65febaa7c7aa53d17ffb879a",
+  "description": "ab81600ad19b3ab6ce73ce8f",
+  "name": "a048bbbb329d09278898a4f6",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.bvn.jinsb.batterydetails": {
+  "author": "d2d87400f8c5e880745c7fe6",
+  "description": "dae930ced95fc2a94d4e066a",
+  "name": "56549403174f7225f17df8c5",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.bytevalley.spotify.lyrics": {
+  "author": "576429d271e81cba85d4ac1b",
+  "description": "dd4e1149d16cef5dbad011f5",
+  "name": "d5d93e8163be22c707cdbd0f",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.charlesqin7.nethudadaptive": {
+  "author": "b05ebd226f39265c04bd2455",
+  "description": "dc31b8d68879a6f895d8cb4d",
+  "name": "676f87424daa0c3d9c2a18a4",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.charlesqin7.secondplus": {
+  "author": "b05ebd226f39265c04bd2455",
+  "description": "07beb48037ef883161acf0ad",
+  "name": "09d0e18490678c7a56020c0d",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.charlesqin7.vpnindicator": {
+  "author": "b05ebd226f39265c04bd2455",
+  "description": "19b071b73e86f2334dd2bfbf",
+  "name": "5a044d325b263f207797a85d",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.cla33ic.dockplus": {
+  "author": "0cb90fafe5384bb809c0f54c",
+  "description": "9eea5de84b726f40eb172019",
+  "name": "756300ca07336e43bc4d1aec",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.cla33ic.lockicon": {
+  "author": "0cb90fafe5384bb809c0f54c",
+  "description": "9bff93a50b72f8441625a0b0",
+  "name": "919fb29e7ef2cefa3455d89b",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.cla33ic.locklyrics": {
+  "author": "0cb90fafe5384bb809c0f54c",
+  "description": "b7524e43e4597eab87adb883",
+  "name": "864a4c61de611c81c61b10cd",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.crux.cc18": {
+  "author": "7fcaf076cb3c6b872396164a",
+  "description": "872348c63e883df6a9ed2838",
+  "name": "4d1e4494d36da594296d1c45",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.custom.liquidisland": {
+  "author": "6da40a6439f36f4dfe15f0fd",
+  "description": "6416bc2c7f501bc82eb51d19",
+  "name": "2088796a1cfb3f71ddf8cbbf",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.custom.sbsize": {
+  "author": "2b51d2c21d0ec755aadb9fa7",
+  "description": "4e06ac7c2424681995f53e0d",
+  "name": "5c7ea238deab61d39816771b",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.custom.sidedock": {
+  "author": "2b51d2c21d0ec755aadb9fa7",
+  "description": "e4b5b7149a4313f1311703bd",
+  "name": "b7d12dce612dfde177ec339c",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.cyanide.appswitchergrid": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "d5ab999c5df89751937a68be",
+  "name": "5bb000ab053dc360d130af7a",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.cyanide.carrieralias": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "e5d9ec19e0860cc3dceeb5f6",
+  "name": "90a0611ebe8fcd1e2153bccd",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.cyanide.disableapplibrary": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "c5f16a6586a96f175719ed02",
+  "name": "84b9bfe18d22781ed8a2eaf4",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.cyanide.disableiconflyin": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "664620a8ad9a28e5cd22f5df",
+  "name": "ff7454bfb3727120ae67c7de",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.cyanide.dockiconcount": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "c90eddeb63a548d14c3d0055",
+  "name": "178d1f212e6dcfafeac2bab9",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.cyanide.fastwake": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "af3e4629a8507da4c5ebdb8b",
+  "name": "a3c62b9e645e66ff7cdff02c",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.cyanide.hidedockbg": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "76bfe8755849b65772b0f6ce",
+  "name": "a75fdbb63bef9b1f3709b46b",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.cyanide.hidehomebar": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "e7fe813a45048b422afbda0c",
+  "name": "2ee6746ded6c4c0c0872ff3d",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.cyanide.hidenewappdots": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "f4599a43277f7465b95cbea6",
+  "name": "61e6a8cbfad002e6286addc9",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.cyanide.hidepagedots": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "4cde7c096339dbdaeddd2c59",
+  "name": "9808a43508125e7f95d33a9f",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.cyanide.homelabels": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "96a27742353ee79b1ae1e8e1",
+  "name": "2c947281eab0050b4b7fe091",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.cyanide.homelayout": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "c3747086712ab56023b570fa",
+  "name": "d9eafd6f4715c840e1ea3057",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.cyanide.locktimeout": {
+  "author": "ef9a07c874d2b009eb303d3e",
+  "description": "ce48d61878b5402e5aaf81e2",
+  "name": "cb1df8fa77e25ea011fdc1d8",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.darksword.motion": {
+  "author": "e06ab94153000a8653e15d69",
+  "description": "eb28d0812a2e56c1a7317eb8",
+  "name": "d9b978bcdaada24db693fea2",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.dyyy.lite": {
+  "author": "221a809c288ecc73ac58107e",
+  "description": "e0653927431c0b016ae46d8f",
+  "name": "5cf2b4218caf420c77c7cbae",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.ephs.wbnoads": {
+  "author": "d3cbe29794700dc60effd559",
+  "description": "319254c9583964c70d52cfce",
+  "name": "d41bf601edc4c1499d57fb5b",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.ephs.xhsnoads": {
+  "author": "d3cbe29794700dc60effd559",
+  "description": "bc31ff25cb1c7a74ed985bf6",
+  "name": "e4aeb50a830b6d9d57169328",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.example.roundicons": {
+  "author": "e98e57a992c5d32f321dcd41",
+  "description": "ef3b18fbeda25cb5e2afb386",
+  "name": "5d5821914f415332683f2e7d",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.ginsu.acies": {
+  "author": "32de9984b8afbca576d219f1",
+  "description": "ebf22393ada0508eb47670bc",
+  "name": "f6f3be7f442165e92e776c3d",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.ginsu.analog": {
+  "author": "32de9984b8afbca576d219f1",
+  "description": "2fe91087bcf92096f51bdb97",
+  "name": "7d6dbdb65f6d6c57c3eb435f",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.ginsu.androbar": {
+  "author": "32de9984b8afbca576d219f1",
+  "description": "99549b0a6a6376237378d923",
+  "name": "c8374186726ceaa20fe1d115",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.ginsu.docksearch": {
+  "author": "32de9984b8afbca576d219f1",
+  "description": "e26dd4a90b715ff876f97284",
+  "name": "5d3adda628e8314bc113ceab",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.ginsu.dodo": {
+  "author": "32de9984b8afbca576d219f1",
+  "description": "f45cd0129c349448c3c888ff",
+  "name": "222661862b3e5347d1946d04",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.ginsu.killcontrol": {
+  "author": "32de9984b8afbca576d219f1",
+  "description": "cacd06c2401be799dac89a3f",
+  "name": "a27c02fa2e8568a48894949d",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.hann.battery26": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "df924f6d92c7641ec757a3e7",
+  "name": "1d9d047a124a7c21445f074b",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.hann.cask.appstore": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "6a8d1b16e93a61bea48f337e",
+  "name": "c9c45c88979a377ddb0f7704",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.files": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "bf244304aac6014547430a4c",
+  "name": "eaafebbfe3a6436f55054f2e",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.mail": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "d95fe6dfe3da953a8b08e64d",
+  "name": "e3a048742f86013a7694f6c8",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.messages": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "369a49b044a336cd0d9a4cd9",
+  "name": "fded9d66f886a0ec1faa119c",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.music": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "f214ecdd9dd986348691784c",
+  "name": "62b35f3db81daa5b8cefe641",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.notes": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "498fa5e5076ad0aeec7fbbcd",
+  "name": "8dedbd860f1542fd3726bbd5",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.photos": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "1f9697390b58f529fe2d34e8",
+  "name": "bf097c8af55962422beb7c0f",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.qq": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "5c4dfc5bb04d16d25c0b28f7",
+  "name": "42fe2ca16c9fec1f5edb9085",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.safari": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "6c0d4a60002ef51182fb6788",
+  "name": "f4c06665554cbd673326171b",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.settings": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "0bcfbbe1611999b014d3d514",
+  "name": "343eb24bfdd4339099b3e333",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.cask.springboard": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "6598f360be9a5d48a17e9f0c",
+  "name": "535d96a2f32fb2b073cab491",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.hann.cask.wechat": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "4d510231eb85af5cadb93d3c",
+  "name": "340ab33bf557d78ab5903df1",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.hann.glassisland": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "bd0f09af6c385a9ed7821427",
+  "name": "cecef54713ab9a752ea16387",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.hann.noglassborder": {
+  "author": "63d629faf1c8a3becef9e1f0",
+  "description": "dc6a8b63d5635622c876b645",
+  "name": "42342024c709ef558b8cc835",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.aboutcustomizer": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "37d82c4beacfe8e5b6876ead",
+  "name": "39d088b68400e82f3c8b7a32",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.houdini27.applibraryplus": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "6df9b0d34387f6220fba7b40",
+  "name": "9615ddc6030eb38aca59c937",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.batterylab": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "0c2c873411c91197af60fad3",
+  "name": "08196d1c32b8094e1b4b32b4",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.houdini27.batterypill": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "535b4e020bd4c15e251005a4",
+  "name": "1e5b9d5e7a681a3651f67d83",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.houdini27.boldersreborn": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "b215023c66b08f21c87a90a8",
+  "name": "7a5b5d62c095f0564677c80d",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.ccenhancer": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "e92b6b0d838cd447018beda2",
+  "name": "07c4f3df31d266147765f0bc",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.houdini27.ccsquircle": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "4888e5e4366ccb2ad87b3ca1",
+  "name": "3aea265f78a43a268393786b",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.houdini27.classicfolders2": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "3361106d981cba325157b375",
+  "name": "356c08c50a010133561cd103",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.cleanlabels": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "26c052053817a0dde0c1d05a",
+  "name": "ba28279dca89e4f1d49f4fac",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.controlx": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "4ab1593b4c26e81f8a8bd8b0",
+  "name": "ea172c6cb5fd2d9610ffbefc",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.houdini27.depthx": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "0732779ba38133621c263929",
+  "name": "1a13b7beabff6e9baaa0885f",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.houdini27.dock5": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "03374a9f5682d4958ef4a8bd",
+  "name": "e86cb9fec078b84767f80cf7",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.houdini27.dockcustomizer": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "0ec4d5e9bd45f4c01cb0a0e4",
+  "name": "342c3d5d72bbf0eb75b6232d",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.houdini27.dockglass": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "2e44b086317b49d6f48f0d4d",
+  "name": "34af664df363d7a7d298feec",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.houdini27.drift": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "dd9fee227535f1efdd8aa1b4",
+  "name": "0f65ce23e75ed582c3820f49",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.houdini27.ersatz": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "374a08385760f4dc4c99efe8",
+  "name": "ef79e8ab6d9048f8bc441175",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.houdini27.floatingclock": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "ecbd50543cf54649d821109e",
+  "name": "2dc24469f7a3911f445eb272",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.foldercustomizer": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "0b3faf72925db35c71712995",
+  "name": "e0a2cba00dfaf0d00abb4a70",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.folderflow": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "cf17b9f4053dd91b65c2d48a",
+  "name": "8bbf51f79f8d5f56831e9c73",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.ghosticons": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "4e3a7fcb3ef313f9181d69ba",
+  "name": "8fd3b86352ec20ffa9a252d9",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.gridmaster": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "f00d4da16947ddeb419afdf7",
+  "name": "939031da8d342ed0cae3403c",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.iconify": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "5f8bc0e08b2154b6220d170d",
+  "name": "a1502719eec31117efe470b8",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.iconshapes": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "d5e8af5d48488475c8289f30",
+  "name": "abff8f67c51eaab8259c541a",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.ios6dock": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "5fdbe84e63ffa9186ff25fd0",
+  "name": "9d3c14c8bdd75b9954603006",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.houdini27.jadecc": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "39116ec850f82de9610fd6c1",
+  "name": "cb5542026c46ca3114dd7020",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.houdini27.keyflow": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "76d1e89204675d4c724130d1",
+  "name": "7a4820999b1c51ec369e8b4c",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.houdini27.lockscreenx": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "68eaf8c700bb425d02d0b30b",
+  "name": "d9061b0eeefd4b62c727cd3e",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.houdini27.multitaskx": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "7419cc67c20cacb7b4280268",
+  "name": "69dd0d80d986573e59edb158",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.houdini27.nobadges": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "dfaa796c2fe53f7062738ac0",
+  "name": "116011c7a51e6aad26468ed7",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.nonewdots": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "5aaa7d8e8d8d94e75978fee2",
+  "name": "f09dc5f1e77bb141df51cd16",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.houdini27.noticenter": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "6d22c0d0734417b18f8cb0cd",
+  "name": "9e91c5b01251211aa90550ea",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.houdini27.notifyx": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "dc8e97b60fe55af0d684b97d",
+  "name": "d42b9f8f9e16495b127764ec",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.houdini27.retroos": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "fe0e9344eda0038352903688",
+  "name": "c69ef3b3a1219f2bbdfa0dc9",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.houdini27.safariplus": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "6ef3ae7daea3d6038603a381",
+  "name": "758b226bf92e7ae54ef073d0",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.houdini27.settingsplus": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "2c8ca7369371f41954835894",
+  "name": "a8c49a89444cc3444ae5e51c",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.houdini27.settingsx": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "b5306f503d4f1ea8227bdd02",
+  "name": "11e506726d80c6659f4650f4",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.houdini27.solo": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "59bdee118527ed8e78843601",
+  "name": "18226e11dbe275b1324be9fc",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.houdini27.springmotion": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "06d874d6a182336b315a911f",
+  "name": "220a53de76af3ebea7c9a2e5",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.houdini27.squarelock": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "e96a3a3e03221936f28d372e",
+  "name": "1cb79e93dc06677fab63ec91",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.houdini27.statusbarcustomizer": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "0b1189987f7d227fa7363e41",
+  "name": "e507f6095716a68a2fbbb30a",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.houdini27.statuskit": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "857f6bbca8a29b474fb678ee",
+  "name": "45819ca110386c65ce8f8710",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.houdini27.statusplus": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "7a675be7703c2e7124efb76d",
+  "name": "f3b227762f1925334b8d8cb2",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.houdini27.switcherplus": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "7b15dd9b56718082a1e21801",
+  "name": "9703577580645e92d349c714",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.houdini27.velvet": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "d9d9c4c12727f24094f7755c",
+  "name": "861d9a5d2b403626463e09ee",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.houdini27.volumex": {
+  "author": "d4f71e3c5aab39ba763a3ea4",
+  "description": "fda90ddfca23c992d543a876",
+  "name": "05a2aef1eab1aaf75255a896",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.iosjs.carriertext": {
+  "author": "af0efbb881e1806efe72efc4",
+  "description": "0b230f1ff7f5cd531bb98f52",
+  "name": "26290aced9abfd237d38097b",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.iosjs.wifiname": {
+  "author": "af0efbb881e1806efe72efc4",
+  "description": "f533a6087e1b64386823a27f",
+  "name": "6e2addfa91f0adc09189c055",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.jaxson.wx.antirecall": {
+  "author": "c5a15999d672969ac8124cdd",
+  "description": "a8737ccd4da7494bdb059f5f",
+  "name": "c44b8cf66ee25bb94cfd4005",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "com.jbjfnb666.appswitchergrid": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "255266a2c1d1399e45133e46",
+  "name": "d5de0b0eb18b1587c03ad9a7",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.jbjfnb666.autoalerts": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "16fe273b525da7ac1f35230e",
+  "name": "b70ac4655f1770d76f749153",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.jbjfnb666.autounlockx": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "d5002379132e9087b346fdff",
+  "name": "8735d31de3118c836734bc96",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jbjfnb666.batterybuddy": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "a4597fae4ee4625a740d3cff",
+  "name": "6afb409b572320177b70182c",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.jbjfnb666.blankicons": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "40883eae4eab90e663c6964f",
+  "name": "acd46cd41523bae9c30e550a",
+  "section": "872a4e943eba24b8c5ccff10"
+ },
+ "com.jbjfnb666.boldersreborn": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "f7d3085c4cca48b11b56cb0a",
+  "name": "cae0fd0d5d5f876dd7c492e6",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.jbjfnb666.classicfolders3": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "b2d98b49f791cc48d1f9af20",
+  "name": "db3e89658f2264fef39150d0",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.jbjfnb666.dualclock": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "87a9bd273146ebfc4b8d1074",
+  "name": "d5a97453896f62361a290597",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jbjfnb666.ersatz": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "5876be09017430e26d859eb5",
+  "name": "cbee58ab3dfe263f5082a018",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.jbjfnb666.events": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "cdfe98e6a4502234b1469761",
+  "name": "ff09b230c52ba3a707d2b67a",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jbjfnb666.exacttime": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "08d77ba2884068f64f90b2af",
+  "name": "52111e4cd95f1045dcd16ebf",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jbjfnb666.exsto15": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "0192177e894c657208160de7",
+  "name": "1b937e5d023837c5f580b5ce",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.jbjfnb666.foldercontroller14": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "93a831f00cc26bccb98533bf",
+  "name": "779127d8713cddc06382123f",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.jbjfnb666.folderplus": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "16595efda0464e5b16caa96d",
+  "name": "1094d627fec693518d131807",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.jbjfnb666.glow": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "8552af56d0e701771f845138",
+  "name": "198df0704c4dc0b0203c2a38",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jbjfnb666.hapticalert": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "eba2466742b720b8d5346026",
+  "name": "a1233088b50a3f2d83381724",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.jbjfnb666.killbackground13": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "e1459289aa596b8ad80ff404",
+  "name": "f8ec324618982b488cc8b633",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.jbjfnb666.legibilly": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "790de34759bf88bd40e7fa6e",
+  "name": "d6ec6b3fc8291c7591861cae",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jbjfnb666.lower": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "c40576aff71cfb7d90cd9f3c",
+  "name": "4dad6a084f29d272448b12cf",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.jbjfnb666.speedster": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "f7afcd5c624434ae89bae84a",
+  "name": "8d7c6e8d8363b82f41417f51",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.jbjfnb666.switchshades": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "7e17c7c96f59f30f320672f2",
+  "name": "0554cec8b8afd748fb2f402c",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.jbjfnb666.tingelite": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "255e020bd4e0ec63091c5f47",
+  "name": "08b79be545bfcb2e45ffee4f",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.jbjfnb666.vaon": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "23ea2816144838437926b665",
+  "name": "b0c7eeae7e81238f674093a8",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.jbjfnb666.velvet2": {
+  "author": "041c01466ef158c5b59a85d1",
+  "description": "35fe4453500fc9a1c8b36de1",
+  "name": "7ebe5b530c535783d23ff212",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jbjfnb666.vivy2": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "5b1a9eedb394fcd6806cecda",
+  "name": "5b9d14d6cebb9838e1683d3a",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.jbjfnb666.yourdismissed": {
+  "author": "bb5dddb6bf5459376a75e239",
+  "description": "95b4ee185fcd7c842de6de8a",
+  "name": "e300d88bccd1f945a4e0a680",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.jinsb.perf120app": {
+  "author": "ffafc7f20b4421a36863084b",
+  "description": "c42a786129e6dc9780eede66",
+  "name": "0405f59cbccf6ee62bb1ff65",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.johndie.appdata": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "6e462d5a03c9244b0bd81be3",
+  "name": "7ffa5cf8a0d8a7b437f5162b",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.johndie.bounceit": {
+  "author": "ae84aa354b5f27f3f46a3ab3",
+  "description": "fbff9e40db1cf03ebe86c0ed",
+  "name": "5590935bf9d27a34d46c1c27",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.johndie.cleanlock": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "d56fd58fcbdbb5230622ad89",
+  "name": "6334f8dec291b3b75b64788d",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.johndie.dotbadges": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "a6bff0063c52ec35b83ddd65",
+  "name": "9638864ea1a8c969aed21b68",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.johndie.edgelauncher": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "9d5cd82a312c2297ef2f5ae3",
+  "name": "b9dcb79164967cc4b957b762",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.johndie.faceskip": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "994e33362b970dc454edc863",
+  "name": "7e5a0f8bbe88e7fcc2af5fa3",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.johndie.floatingdock": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "7b35815448df7fba1d9c8d5b",
+  "name": "6a4ba86c8fc923653e36d042",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.johndie.iconshapes": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "b23c27db2f5bac7e9911537c",
+  "name": "f570705dfd42865de6436472",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.johndie.noapplibrary": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "d293b4d51364f3d1a19d73b1",
+  "name": "91fbc01563c014a2c4c671d2",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.johndie.nocameraswipe": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "895667dd265ac2297f739515",
+  "name": "fc549e6440c3187c5c877f76",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.johndie.nodockbackground": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "31fb871e55903c4aa53e01cd",
+  "name": "ebd7415ab4e0370449835abe",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.johndie.nohomebar": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "ab4f3ff26f3c11ed8dae3bea",
+  "name": "0b5406745e35979b5046b070",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.johndie.pulloverpro": {
+  "author": "1e4467de29efd8834e165ac0",
+  "description": "19b5289f7142bcb905c8b3b9",
+  "name": "02342348ae65f75eb78fd6ca",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.johndie.taptolock": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "a0437b7b2106e51f2470d553",
+  "name": "491ba1b792d4e0a2a0eae2ef",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.johndie.triggrlite": {
+  "author": "62d43955da300e4656e4c274",
+  "description": "f0e8230b2aa753df285cb99c",
+  "name": "c01571d8c0bd4d6ebb67d6d6",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.johnherry.cameraclick": {
+  "author": "6da40a6439f36f4dfe15f0fd",
+  "description": "79d5846d7660c8f58227c57e",
+  "name": "0532dfb69bc401a00b392cde",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.johnherry.cameracontrol": {
+  "author": "6da40a6439f36f4dfe15f0fd",
+  "description": "98b3b6fce341222b49f769ac",
+  "name": "7ef3170f58278be1238e9e29",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.johnherry.dynamicislandliquidglass": {
+  "author": "6da40a6439f36f4dfe15f0fd",
+  "description": "d08455f2808ad6a001c61270",
+  "name": "11d8d43d3120a2c34730d691",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.johnherry.snowboard": {
+  "author": "3f3c20ca0b519cd8163dac88",
+  "description": "d79880f7dde7a671da1fb13f",
+  "name": "28ba6358f01a3cfdeb65d8d6",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.johnherry.vivostyle": {
+  "author": "6da40a6439f36f4dfe15f0fd",
+  "description": "2d2da416ff6a1475c132f182",
+  "name": "3cd47540d1af494030b96763",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jq.douyinlite": {
+  "author": "e86926b4413c85001bf1cdb2",
+  "description": "9570467ebec4803c669c807c",
+  "name": "7956a8b21f5d875f40b85485",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.jq.fanqielite": {
+  "author": "e86926b4413c85001bf1cdb2",
+  "description": "e8b032e2ca802447f33dd9e3",
+  "name": "e444fd9e99a006d9daeb10b1",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.jq.qimaolite": {
+  "author": "e86926b4413c85001bf1cdb2",
+  "description": "dbf05115d10180c2d5eedcf2",
+  "name": "76fc2727c86f83acf13ee3c5",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.jq.spotifylite": {
+  "author": "e86926b4413c85001bf1cdb2",
+  "description": "bcf8f97da04f6651d2862c67",
+  "name": "0161807034d60735a2336f98",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.jq.wechatstep": {
+  "author": "e86926b4413c85001bf1cdb2",
+  "description": "01ffa08a71f44ce7e172a70d",
+  "name": "0d54ec7bdeedca65ab69e209",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "com.jq.youtubelite": {
+  "author": "e86926b4413c85001bf1cdb2",
+  "description": "da9321fc72ef7a73a48e8bfe",
+  "name": "d7836e99c4cd26996ba449a2",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.jxyytf.edgeglow": {
+  "author": "56b30e573b7632472ff64e6b",
+  "description": "5fa8a256ce02d1c2099675ab",
+  "name": "bd5cc7f7adb1b5ffabb0ce68",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.jxyytf.slidetounlock": {
+  "author": "56b30e573b7632472ff64e6b",
+  "description": "b3c8dca7b550e8d5d2d494db",
+  "name": "b306c8d850b2727e03267e88",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.jxyytf.volumebar": {
+  "author": "56b30e573b7632472ff64e6b",
+  "description": "4b8b4adb1988b27ff32cad2a",
+  "name": "87511aa506d3e4526109a31e",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.jxyytf.zeppelin": {
+  "author": "56b30e573b7632472ff64e6b",
+  "description": "9a9042d0d088d98ea5868f28",
+  "name": "fd6cd7abe6ed3cb040431295",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.jzmxl.badgewords": {
+  "author": "e96fc5bbf77e5a992b11251f",
+  "description": "2e548d860a240d3c18ebd13d",
+  "name": "d3c4e224175219e5b19826c1",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.jzmxl.endlessdock": {
+  "author": "e96fc5bbf77e5a992b11251f",
+  "description": "cdc8ee6dc3f20d57e14a6925",
+  "name": "997d0b9756f820856f1c3a3f",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.langshiyunyi.fluidity": {
+  "author": "0274fbde33216ad952e7b3ba",
+  "description": "2760cfbd57d42cfdfd2b3999",
+  "name": "8ef9df8647605500f5c86835",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.laoda.wechathelper": {
+  "author": "84afb53ccdeac173ed9ebe15",
+  "description": "8aacb3349d47e51498b3f983",
+  "name": "effe10b00c6be83570aeb51d",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "com.lebang.douyinclean": {
+  "author": "e332a6b7d676fad661f92bc3",
+  "description": "48441f450212bae83c72561f",
+  "name": "a4cdf33a1b1f54a13b34a8a8",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.leslie.duobarjs": {
+  "author": "07c247dccd1b351786328aa9",
+  "description": "421674f449ecc9faebacf4dc",
+  "name": "3c1fc3c042dcfc9d65d8fd5e",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.leslie.nethudplus": {
+  "author": "37261757e9c7c934d68fe8dd",
+  "description": "2c3d40c641cd371a2c7c6e23",
+  "name": "d47628adfe354e084e1a48ed",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lhhlzz.clockformat": {
+  "author": "993a48a1f466d84b7f655891",
+  "description": "50d8aef9e26200136fe471d1",
+  "name": "21aeccb9c5a581cb971d5e99",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lhhlzz.duobarring.dualsim": {
+  "author": "993a48a1f466d84b7f655891",
+  "description": "19ad0a98b2944d0a0ed9035c",
+  "name": "8a2b4ecc14d5ad683c993e6d",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lober26.anitime": {
+  "author": "2529dee3bbebead91fa3237a",
+  "description": "9af8d995ab74ca7fe81715de",
+  "name": "276525fa9766d5619bb8e51d",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.lober26.clockfix": {
+  "author": "2529dee3bbebead91fa3237a",
+  "description": "b3ba540fe64da12fe8cf13c8",
+  "name": "b7f462e33830eb540601c1ad",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lober26.controlcenter27": {
+  "author": "66ef0672e3339fb91cdbddbb",
+  "description": "e72b2079c3f5fa1ee73b7d29",
+  "name": "45811509ebf798e4a5c0e9f2",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.lober26.dockplus": {
+  "author": "2529dee3bbebead91fa3237a",
+  "description": "12fa5c535f6ae3510f55804d",
+  "name": "5c98f8074c74917b7fb3a1b6",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.lober26.duobar.capsule": {
+  "author": "2529dee3bbebead91fa3237a",
+  "description": "9117d306a9f359a999b5dc79",
+  "name": "2f771fb9174c553050e9fd4f",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lober26.duobar.ring": {
+  "author": "2529dee3bbebead91fa3237a",
+  "description": "9117d306a9f359a999b5dc79",
+  "name": "b50db30a7bae5553863b81b8",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.local.islandbreath": {
+  "author": "5c54a576704cfe93980e4bb3",
+  "description": "74092890c02b75582fa22905",
+  "name": "d924cb9837e72eb42c6d61ea",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.local.thinbar": {
+  "author": "c353edc470dd0eba29778ae7",
+  "description": "2e46690bcaefbcb81464a4a0",
+  "name": "504bab4a1e8828fcea422097",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lsnguyen.ios26battery": {
+  "author": "12fb61c49163bba6f3f5306d",
+  "description": "ea4ea35060fa428bc7b0ee2b",
+  "name": "c511192341ec9e44cc505aa8",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lxr.batterymood": {
+  "author": "c43520b579dc5ec3e55237bc",
+  "description": "af55bbfbf1451b4e6a1635fb",
+  "name": "d175de4c54c2dc89dc869124",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lxr.fliptime": {
+  "author": "c43520b579dc5ec3e55237bc",
+  "description": "4adeef72277ad3953e8b52b1",
+  "name": "eb689cf96259d4de415d10c2",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lxr.ghostbar": {
+  "author": "c43520b579dc5ec3e55237bc",
+  "description": "f035bf8029066b91d7122d9a",
+  "name": "00043d0ea2268afa2624f8b2",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lxr.pulseclock": {
+  "author": "c43520b579dc5ec3e55237bc",
+  "description": "72cfab4cd13410ac586a6311",
+  "name": "839c57d4e6964e2ad3ce33d0",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lxr.rainbowbar": {
+  "author": "c43520b579dc5ec3e55237bc",
+  "description": "a0aa9b61ef1f9d7d2b389077",
+  "name": "1ce1c217d770229234f9414c",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.lxrenz.legacycc": {
+  "author": "a12bdf6c0c74cf9e1f27be79",
+  "description": "c3b436dd031b1e8142315d53",
+  "name": "99e62dc0d6c60a52137ae40a",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.m3trika.islandoffset": {
+  "author": "55d4e97e9a44460031fe48cb",
+  "description": "05c0d0d4a0c48fcdc706635e",
+  "name": "8e6b0358ddf53d8f0aa42636",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.m3trika.roundicons": {
+  "author": "55d4e97e9a44460031fe48cb",
+  "description": "b37b88fb82242e4adc3a2de3",
+  "name": "78d35a7cef0f387e30fcf5a5",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.martinn000.cameraclick": {
+  "author": "2d020186e7d338e1ba4edbc3",
+  "description": "93781fa90014625834d38c8f",
+  "name": "3aed14c84cd32007d5ce9f30",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.martinn000.cameratorch": {
+  "author": "2d020186e7d338e1ba4edbc3",
+  "description": "2d465b17c62d01a170de5680",
+  "name": "8caa3b0570232f357f37264e",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.martinn000.freepip": {
+  "author": "5058ab5f3b673579dd1ecede",
+  "description": "96f3954db53e0e621e9fa3a8",
+  "name": "593bf1d280c3d8017e2298ba",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.martinn000.nohomebar": {
+  "author": "a1803ef787be1f0f83e56835",
+  "description": "fb0fc1729c68092ad3c2c376",
+  "name": "cd2f1a19d41fe9c63da0893b",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.martinn000.rotationlockfix": {
+  "author": "a1803ef787be1f0f83e56835",
+  "description": "62a6418282e42f47ee3eef76",
+  "name": "988e0cfefafda0db95ce6735",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.mineplayer16.hidehomebar": {
+  "author": "88cc54dd63c3a0d7d43bfe17",
+  "description": "edff013779450e45915c01d5",
+  "name": "2ee6746ded6c4c0c0872ff3d",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.mingzi.dockfade": {
+  "author": "6602499312727f1091c38939",
+  "description": "cb1ce730a05d0815073d3540",
+  "name": "a7df42c63b6db2ae1c856e78",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.mingzi.jinsb.atria-home": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "3b4efc2ebb5e20e52f38c8db",
+  "name": "8babeb32d1b009a470f46cb9",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.mingzi.jinsb.dada": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "9fe329b165f9ab343b51ba22",
+  "name": "2b9419dc9ad513017a6855e8",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.dingtalk": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "6866efeb23b553bcc7173188",
+  "name": "9fc5cbaec2cb3c45ab76f6ee",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.drive": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "11e18256405f7ed755d1f102",
+  "name": "2aac45c7dcd2ca1e23d414fe",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.escanu-noad": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "477a5471fb29a7429c395edd",
+  "name": "8e864e1338b8640d014b795b",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.fliggy": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "39236a1e0cb9243d4510a411",
+  "name": "ceeaef8d7a6f50ea28f1d2b8",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.floatingdock": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "b8360007c1008aa984137d60",
+  "name": "0e38225a4067b6ccf0ebd51b",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.mingzi.jinsb.foldergrid": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "ee6a820ebb124dafca546967",
+  "name": "6a1742ae61004af87f8d3838",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.mingzi.jinsb.lime-disable": {
+  "author": "92484907585cc77514f634b9",
+  "description": "b1096e113934681c1d0c9413",
+  "name": "6cd9dd06148c8383f2510b7a",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.mingzi.jinsb.nosplash.ctrip": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "0612e6d0dd79104e94921f7c",
+  "name": "9b8720e78d2ff96ae362a05a",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.nosplash.gdmobile": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "d9ade8dae8da691eb2c255d6",
+  "name": "9d72f8023180d6222aa25fe2",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.nosplash.xlife": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "0104c612c9762c0a1f20ac5f",
+  "name": "86926311d03807e1a4928f2d",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.notify-autoallow": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "ac334b081a03ff039f9ab20a",
+  "name": "f2aa08a4f98185c83ff35f10",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.mingzi.jinsb.pear-noad": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "447fc72074ea1363bbc35b71",
+  "name": "7e807379d749809afe8d9e53",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.powerappzh": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "2c2362f8190316106bfedd12",
+  "name": "ed0d1a3b61f167f6824319a4",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.wb-menu": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "4f5d6afafd6026d522a3db33",
+  "name": "cdde2e2cb5f3be643def997a",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.mingzi.jinsb.wbnetlog": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "6ed07e3a99f542ba56dc9658",
+  "name": "4403ed0bfc7723871e0db943",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.mingzi.jinsb.weifeng-noad": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "f35982782e3889a5313ed120",
+  "name": "d24f23656c479de8404d300d",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.xxt-longpress": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "a89f32c9d51acd09d7ff4cec",
+  "name": "f0957ec2f8369bdccb1d4689",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.mingzi.jinsb.yiqizuoye": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "577a097dc40f3ad6c855ace3",
+  "name": "f902a3f5e487cf6a05dcadd0",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.jinsb.youdao": {
+  "author": "e4cc95ccb5187a827f1cd99b",
+  "description": "61321148de1133423449911f",
+  "name": "ca65bbde3a27b80bf2f7c3ba",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.mingzi.nobadges": {
+  "author": "6602499312727f1091c38939",
+  "description": "43e72145fa68b707f5acfca3",
+  "name": "116011c7a51e6aad26468ed7",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.mrp0tat00.cask3.discord": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "7402383e23583f48207f8f1b",
+  "name": "bb1195e9deeaf4a90f3d42bc",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.facebook": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "db2d6786797851b6e68c94fc",
+  "name": "f67ae8984e2ee4fd716dbf5d",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.instagram": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "5cdd9a224d337f5da28a601b",
+  "name": "4b41e72458170178efeb3b73",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.reddit": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "d098e50a55f18601c4c64ea5",
+  "name": "a928af75e18bd1232e4273b0",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.spotify": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "06c2a6213141b32df496d2c6",
+  "name": "ee255b0819218fec2452ae82",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.telegram": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "8b82653eb62f98a133149cb8",
+  "name": "8ab235fade00b95082f2c73d",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.tiktok": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "9736b63026ea9e4c9cfa4d31",
+  "name": "85d193b47eb169dbb43acf0e",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.wechat": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "d51058955f463b1433b2892a",
+  "name": "6eee8da95f147de9491e207b",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.whatsapp": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "25757841788bfa475bdd909d",
+  "name": "63f5c9618d112efea48f24cb",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.x": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "a7f00d38b72977014595d097",
+  "name": "740db7a2563d4b580664a453",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.cask3.youtube": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "5bb96c29b7b1288ad1528c81",
+  "name": "147be8fb1eed5e0bcc993717",
+  "section": "95644b3ef516a6eda5ab71c2"
+ },
+ "com.mrp0tat00.gravitylite": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "0fbe4f895370ed8b861bcb3b",
+  "name": "e452068629e460416934fff9",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "com.mrp0tat00.iconradius": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "92f2e356b996bc4c364b5934",
+  "name": "f3dd41f45edb55893d8d0f49",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.mrp0tat00.latchkey": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "5b06ffe69025ba6e4b4bef04",
+  "name": "0e7343b6ec92e00c8801d55a",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.mrp0tat00.timemover": {
+  "author": "3371bdf72cb0673425f03df5",
+  "description": "57598d9f7fe96c181307598e",
+  "name": "c47f93a1cb9b9f2cd7de837f",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.myname.duounfold": {
+  "author": "97414fab5f7511849c0f6507",
+  "description": "472b2344a012007f6257f3d3",
+  "name": "52f8ec41e6a472b002bc26aa",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.nahtedetihw.closeall": {
+  "author": "a8312bf65c505545ccf53ed2",
+  "description": "cbdddb6f7c937cac9be2ff53",
+  "name": "febc7bf71afd6077eaa00c0c",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.nightvibes33.appdata": {
+  "author": "42b1d2d9df38227f6c3238f1",
+  "description": "fb0e04d4f7daeb06179c6a12",
+  "name": "7ffa5cf8a0d8a7b437f5162b",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.nightvibes33.cranelite": {
+  "author": "42b1d2d9df38227f6c3238f1",
+  "description": "0e763e19fcf57348b1605fac",
+  "name": "2aa7a165e509ff0609c81dc9",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.nightvibes33.noisland": {
+  "author": "42b1d2d9df38227f6c3238f1",
+  "description": "6f18f9cb1389df944cce8d6d",
+  "name": "c90ffad834f37ac3d81ffd08",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.nightvibes33.notodayview": {
+  "author": "42b1d2d9df38227f6c3238f1",
+  "description": "22eba88d9bac55101eba1ad0",
+  "name": "cef5a15eb6be88becde5e034",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.noisyflake.magmaevo.jinsb": {
+  "author": "b6d41ab18272d14dcb0a69a8",
+  "description": "eaaead3f317a1537729702e0",
+  "name": "9337baa59fedc02922601d89",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.port.atriadock": {
+  "author": "7709923de7fd4018e0c35df5",
+  "description": "d64538df916bd7a9665b1a2c",
+  "name": "7ab24cf3e44e7e2b1c88696f",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.port.batteryface": {
+  "author": "966ae75defa4a9c05de0ce8f",
+  "description": "300f73883b8b8b7aea988b06",
+  "name": "c3bdc05d534f0f4c7285cd8e",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.port.dockcols": {
+  "author": "964c1c7919e5e0ea71407716",
+  "description": "a35e0622e46abb3533b72f08",
+  "name": "db367d473d7d2450f56f5647",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.port.fluidity": {
+  "author": "c3db6b1e006853680e3bc5d5",
+  "description": "e9bf9862a082aae54e559ac6",
+  "name": "d1b60fcade80c0dac9ef6b1a",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.port.force120": {
+  "author": "7709923de7fd4018e0c35df5",
+  "description": "aba6bcf8354854adccc167f0",
+  "name": "73b2f09b2be43da2a141d6c9",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.port.iconround": {
+  "author": "7709923de7fd4018e0c35df5",
+  "description": "bd679b40d1b751cbb0fc938e",
+  "name": "99183ec16ed62e91db41bf4a",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.port.safari120": {
+  "author": "7709923de7fd4018e0c35df5",
+  "description": "436dc60a36eae96e2aac8440",
+  "name": "a52cbc3f388f831216d48b41",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.port.x120": {
+  "author": "7709923de7fd4018e0c35df5",
+  "description": "1ec150bd62a7ff181b724fc6",
+  "name": "ec4bc321b305de757231c406",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.port.yt120": {
+  "author": "7709923de7fd4018e0c35df5",
+  "description": "10e7fca3aad45f31e40407ed",
+  "name": "9ff0fe99e4cfd020b6cdd85b",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.qimiao.wcrefine.lite": {
+  "author": "a0449e733f1ffb20ba786480",
+  "description": "22e401f66d3587ebfcc02962",
+  "name": "9830c7c5c3a0eb64098c94a4",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "com.shef.batterytint": {
+  "author": "0b5977b051e06f752672de47",
+  "description": "9731f17f35da338cf1568933",
+  "name": "9f22e64247af639944daf97d",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.shef.carriertext": {
+  "author": "0b5977b051e06f752672de47",
+  "description": "855bfa743f589b14661bea0e",
+  "name": "72d733d5d95e9cc3fbd47eaf",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.shef.extdisplay": {
+  "author": "0b5977b051e06f752672de47",
+  "description": "bbfcca8d2aed89803e527be0",
+  "name": "91e05b4dd4855b67a3a85e76",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.shef.nobadges": {
+  "author": "0b5977b051e06f752672de47",
+  "description": "7c7f74f0689d4841452f95b4",
+  "name": "116011c7a51e6aad26468ed7",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.shef.nobattery": {
+  "author": "0b5977b051e06f752672de47",
+  "description": "acff8e3e80e54be6c8a60c01",
+  "name": "8fe7d83c9621d66621efc462",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.shef.nobolt": {
+  "author": "0b5977b051e06f752672de47",
+  "description": "7780b6c9ce96963bc95866c4",
+  "name": "08ee405e0c210d6752d92445",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.shef.noclock": {
+  "author": "0b5977b051e06f752672de47",
+  "description": "ea7d0d009c03b12041cb0f53",
+  "name": "75bf130aa25d19c8389790ad",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.shef.nostatusbar": {
+  "author": "0b5977b051e06f752672de47",
+  "description": "f92a36bd4607ce5d79d165e9",
+  "name": "ef041f26c41b2c1f728cecf2",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.skylo.atrialite": {
+  "author": "5b1c20aaf86d8b59e1750398",
+  "description": "2065ddba5239091d682a73d6",
+  "name": "44964876c0b5b67d1c0f69b7",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.skylo.batterybuddy": {
+  "author": "8a03473c50b30961d39bca84",
+  "description": "df93f890639daf1ff2941a80",
+  "name": "4b871a6e41bcf54bf72f01c9",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.skylo.gridsize": {
+  "author": "5b1c20aaf86d8b59e1750398",
+  "description": "863f41490fddbb1a0f52c70d",
+  "name": "9e44a33ba430bbde7abba29c",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.skylo.lunajin": {
+  "author": "5b1c20aaf86d8b59e1750398",
+  "description": "cc580c821d8ad1f8ec974f98",
+  "name": "10d4871969e9950e53add31e",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.skylo.nowplaying": {
+  "author": "5b1c20aaf86d8b59e1750398",
+  "description": "9ad978898d8aeddce3f55459",
+  "name": "25124cc434ef98ec24b86fb3",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.skylo.sproutling": {
+  "author": "5b1c20aaf86d8b59e1750398",
+  "description": "dfda5dbc802b91191df92b1b",
+  "name": "334504b9bde9110105192538",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "com.smash.leytv.infinite": {
+  "author": "e4cdbd946834059029ad25f1",
+  "description": "443b9c060421f8362896ef63",
+  "name": "a41da580e9fd94ff2f58a00b",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.snowtweak.jinsb.snow": {
+  "author": "526a3952cd8d833d9d2f4ac8",
+  "description": "cb40e9917dfc39c365c247b6",
+  "name": "7b00fc80fa3255459cfda559",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.spark.snowboard": {
+  "author": "7ae9e805426aa1cb2d7e1fb5",
+  "description": "06b8236bd829f7f6316d333f",
+  "name": "bcea3fa8a136956ff92c30e2",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.tian.doubletaplock": {
+  "author": "c313bfaa8f635a30a8c8d86a",
+  "description": "398b91153f703aad83886845",
+  "name": "7eb7e7b811dc090158fcea61",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.tian.netfont": {
+  "author": "c313bfaa8f635a30a8c8d86a",
+  "description": "0c13d562ca10dbafd20eea83",
+  "name": "4bf51d7baa411c0906dc9bc1",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.ting.appdata-zh": {
+  "author": "be401b4040be3a16b3e96c33",
+  "description": "f9e38b4b56468c90a8f2e2c3",
+  "name": "4bdbfdbdc231fb8aa167626f",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.ting.live2dpet": {
+  "author": "47833503325d823f93c85574",
+  "description": "82afd7d189a913d351836404",
+  "name": "7b3aba91dd88ba44574095da",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "com.ting.mygocharge": {
+  "author": "47833503325d823f93c85574",
+  "description": "e2fe92d8c142fa479c0b0646",
+  "name": "232d8328fae4414e5d362e53",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.ting.mygotime": {
+  "author": "47833503325d823f93c85574",
+  "description": "050429fc18ac0664805cc98e",
+  "name": "fd0d87a1370a52a553989b00",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "com.toopa.snapmenu": {
+  "author": "2df55576afe70742e64d931d",
+  "description": "0338902a89f1211b4caaa108",
+  "name": "2bcedc05275838a60f4c1a08",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.toopa.youtubemenu": {
+  "author": "2df55576afe70742e64d931d",
+  "description": "13a10349bada30c8f55a408e",
+  "name": "1dda2faf641f3c990b7f7491",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.tr3tol.flexclock.jinsb": {
+  "author": "472d9d6587a29dc050ad1327",
+  "description": "c1421eb7b20693938a7210de",
+  "name": "72778950886a43c6c6ec8e07",
+  "section": "15679f313c159588f667f457"
+ },
+ "com.tweakhay.chatheads": {
+  "author": "408c4acc5bf6f5ed048d4da0",
+  "description": "aa43ad8bd7bee5c0f59a4775",
+  "name": "137cc113c7c9ae9315f5592f",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.ug404.ugfloat": {
+  "author": "73232bab679f1ff9e235adb0",
+  "description": "43e8da66b08ab876f7c457f7",
+  "name": "8252d9bae813da975cefdb97",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "com.urzex.classiccc16": {
+  "author": "112cb9adde1d1736c5ea8316",
+  "description": "3fb2de01498398d268b2de92",
+  "name": "e23ea5ca522acf706c268cfc",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.urzex.controlcenter18": {
+  "author": "bcbaa686af9a9a4ec0d62b0e",
+  "description": "bf92db646c4b1837ecaa1cd2",
+  "name": "12cfff5103e4707bb5afd671",
+  "section": "f582ca8bfb0230e532187bff"
+ },
+ "com.urzex.glassisland": {
+  "author": "112cb9adde1d1736c5ea8316",
+  "description": "1d19fc46b97a5b65b83ddb3e",
+  "name": "bdd048975febadd69c1654c2",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.urzex.splitscreen": {
+  "author": "c46405bdee19841600d5d356",
+  "description": "9372100dbcca204cbc9a04b4",
+  "name": "905d32f314299db435d80a8a",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.vex.popoutbezel": {
+  "author": "c742e9ed445a18d9a0176cb7",
+  "description": "61a1f4343a2d2b3b5bc2b7df",
+  "name": "28353769c48f6e013b93e52c",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "com.xandergreer.camremap": {
+  "author": "a9338275ee58b995a35bb2e5",
+  "description": "7c6690f5fc43233c6fa003b7",
+  "name": "4d43b094096bb08272744b70",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.xiaodoubao.doubletaplock": {
+  "author": "86bab955b0d6c2015c15c261",
+  "description": "0c7e38889d0050d96cf88385",
+  "name": "7eb7e7b811dc090158fcea61",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.xiaodoubao.hidehomebar": {
+  "author": "86bab955b0d6c2015c15c261",
+  "description": "741d44b000d611d0129bb019",
+  "name": "b528f0505082737fc391ded2",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.xiaodoubao.ipaddock": {
+  "author": "86bab955b0d6c2015c15c261",
+  "description": "39185a4020af8185d628a2ee",
+  "name": "dd0d55e6d688e5d07b356898",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.xiaom.baidunetdisk.adloc": {
+  "author": "0ff4b00be7052fa3a3654e86",
+  "description": "328b7a062489a8e4a8bd7a14",
+  "name": "7163e7d2a24a2cd0e191c2ea",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.xiaom.bluedx.adloc": {
+  "author": "0ff4b00be7052fa3a3654e86",
+  "description": "adfd5d7dd089ccef458246fa",
+  "name": "471a39cc6a79ee3ec344fe62",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.xiaom.chinatelecom.adloc": {
+  "author": "0ff4b00be7052fa3a3654e86",
+  "description": "0113f7e2840bfff008cfc43a",
+  "name": "2ff322ab7e6409994b98e49c",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.xiaom.fanka.adloc": {
+  "author": "0ff4b00be7052fa3a3654e86",
+  "description": "9159b8cf79f525ea507e04b8",
+  "name": "8af384bc1c1de2c6ad7f48f4",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.xiaom.fankanew.adloc": {
+  "author": "0ff4b00be7052fa3a3654e86",
+  "description": "502c999743d51ff43d703475",
+  "name": "b01f4b256473b59bb63011e1",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.xiaom.meitu.adloc": {
+  "author": "0ff4b00be7052fa3a3654e86",
+  "description": "931ee6c538b2aa303b535346",
+  "name": "f30c8de2469716078e578427",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.xiaom.quarkdrive.adloc": {
+  "author": "0ff4b00be7052fa3a3654e86",
+  "description": "24cf8c973749392dcfa3bbdc",
+  "name": "c6c2851ede6609679d6ef196",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "com.xiemu.duobar": {
+  "author": "bdd33116615aafd6804b6d9f",
+  "description": "da1dc6eef26ee615ba4593f8",
+  "name": "0586b8c032aae12b8bc913ab",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.xiemu.homebar": {
+  "author": "8ad00bd4f8635003016d1ae3",
+  "description": "37f898e97e0859f5cbe688f4",
+  "name": "f228a6b0f7cd6658f37122b0",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.xiemu.ipaddock": {
+  "author": "8ad00bd4f8635003016d1ae3",
+  "description": "275254659cd7798e1c4878d5",
+  "name": "559c7914a3d91ef42f8c4057",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.xiemu.islandlyrics": {
+  "author": "8ad00bd4f8635003016d1ae3",
+  "description": "6600c922f41b0f6f76efc15a",
+  "name": "7bc7a62d80d23e7dfd5b48c1",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.xiemu.notisland": {
+  "author": "bdd33116615aafd6804b6d9f",
+  "description": "5fdc78d504c7b839c7bdd2b4",
+  "name": "ff430fc85796ef15b0beaae1",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.yan.doubletaplock": {
+  "author": "89de1eec3e9cfc6e1123c8e0",
+  "description": "d69de8767b9de3002da59732",
+  "name": "b5575b6b32bad4405f7ca6b1",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.yan.hello": {
+  "author": "89de1eec3e9cfc6e1123c8e0",
+  "description": "0b25e2699b65b560f0222670",
+  "name": "41530fb12f791461fe689340",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.yan.hidedock": {
+  "author": "89de1eec3e9cfc6e1123c8e0",
+  "description": "ed46d30aa4048c84b63700f7",
+  "name": "fb906c6ae039df4a955c0514",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.yan.hidenewappdots": {
+  "author": "89de1eec3e9cfc6e1123c8e0",
+  "description": "8b03e1076f4a6a0131b8685f",
+  "name": "9e2df54e9eb1b8f4cd02f999",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.yan.hidewidgetlabels": {
+  "author": "89de1eec3e9cfc6e1123c8e0",
+  "description": "c507c5328c3f83309218b9c4",
+  "name": "dbf51575ac61af6bbc97245d",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.yan.quietstatus": {
+  "author": "89de1eec3e9cfc6e1123c8e0",
+  "description": "d56005d797eee62cf3b00c7e",
+  "name": "7a1a9163d9e48afe8417d0ee",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.yangjiii.island": {
+  "author": "fe893dd3ea8303815db495e2",
+  "description": "dc4cf52192b8431b83639284",
+  "name": "8e9e85a8a27d282ad9c97d92",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.yaryk007.dynamicstage": {
+  "author": "1e6fbf8cfa6c564201dd5374",
+  "description": "c830a1b5f7fb1b5d9f52e2b6",
+  "name": "a7dd7fb1591125bad65413ed",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "com.yaryk007.tweakinstaller": {
+  "author": "1e6fbf8cfa6c564201dd5374",
+  "description": "b4a12bd774069957e9daadd0",
+  "name": "ce0cef879d957d71fca6e380",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "com.you.statustint": {
+  "author": "34ec95282f188949303427f2",
+  "description": "2bbecb78c2462c647483b3d1",
+  "name": "8e946ada3d882d39578aa44a",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "com.yu.desktoppet": {
+  "author": "03617cac955b1a1d711cf50a",
+  "description": "ce9ed99ab6e94c70cd331158",
+  "name": "931ae480a4e640d2568809ee",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "com.yv5b0.bonneannee": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "6be0b9e3fc7cc7fc4ae126a7",
+  "name": "d0a8639102330772a1c12854",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "com.yv5b0.dockbounce": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "b1f432cc2eeb5c92ffdf46bd",
+  "name": "e21627d5bc920238b1d1afac",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.yv5b0.ipaddock": {
+  "author": "d5e8fc04d75afe1900d1d070",
+  "description": "37bc2df0dd81fb21ee37cf78",
+  "name": "0dbb8637fd4b9a3508693897",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "com.yv5b0.labelbadge": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "b79a0dec25319031f10acb58",
+  "name": "3c5487b447a7a351b380a370",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "com.yv5b0.minibar": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "a65489becbf168ca0e888864",
+  "name": "b93b9ef6d2ad82734a744d4a",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "dev.0ruka.charge": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "556ba6571e2fe46ef149a053",
+  "name": "9f9546f4b3fed609a94b2d3d",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "dev.0ruka.chroma": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "a787006dc2be6fcad98a6c63",
+  "name": "aa37f886c2cd5d6a69fdc3e3",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "dev.0ruka.crt": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "1d5ab07c4fc35585b7243df6",
+  "name": "db3e53b3164872c7b5f01975",
+  "section": "15679f313c159588f667f457"
+ },
+ "dev.0ruka.edgy": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "867b7c4c162b36facd62007d",
+  "name": "101d9bf0923b633229da2e34",
+  "section": "15679f313c159588f667f457"
+ },
+ "dev.0ruka.flurry": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "4e4e0cfd6cca4afc9752edc1",
+  "name": "dd0fc513399b78f1c6f48f1b",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "dev.0ruka.goose": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "032e5771bd21a7b211f5d31b",
+  "name": "55cd3519863472e6fb3157e0",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "dev.0ruka.gravity": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "b4f82dcd5290418d4b7ceb99",
+  "name": "8e52a754d4807324e648ceab",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "dev.0ruka.instagramlite": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "721080526258cc914255b19b",
+  "name": "97426ca79fda789580debf06",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "dev.0ruka.livewall": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "27f457bcbd2b72472b9349ed",
+  "name": "d6725f3ddad227e03599e3a2",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "dev.0ruka.paddock": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "be0555bbcd2807109100f85e",
+  "name": "2968f619601a0578e4efff76",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "dev.0ruka.perapp": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "ff95b9b41e91f2c7b4e94ab4",
+  "name": "01fb261b9d59f232377080d7",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "dev.0ruka.skipbuttons": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "c9b77ad9316e9fb962f35b73",
+  "name": "5cd0740ef88be342f5045a93",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "dev.0ruka.taplock": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "69978d01d15b0f805f2ecdfd",
+  "name": "4cd59864826e14164feb1f92",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "dev.0ruka.waves": {
+  "author": "c5ad797b7327243bf37061c7",
+  "description": "996bbc380fa943a80ccdbf2b",
+  "name": "186484dccf7357eb9c29430f",
+  "section": "15679f313c159588f667f457"
+ },
+ "dk.hlvm.swipelaunch": {
+  "author": "9dc209b8d0d129909cabb896",
+  "description": "b386693aa1c99bd39930a169",
+  "name": "2314fdb35db44d4c8bc7d231",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "eu.midkin.smartvolumecontrol3.jinsb": {
+  "author": "4d4201ba224b5a6f8c8f0bea",
+  "description": "14ab960976c3d68845953a0b",
+  "name": "76f1fedac4a41f6280e3d1d5",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "fr.perso.heuredate": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "30e70a7a7041341c20e40ca8",
+  "name": "5a85d8c19f6c289922749180",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "fr.perso.horloge": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "b1e4a3cb1a3deb6da9921301",
+  "name": "54699dab1134e9fb3c84405a",
+  "section": "15679f313c159588f667f457"
+ },
+ "fr.yv5b0.badges": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "80b7e0de565436e6e6d79108",
+  "name": "718e1da5dd91fb2af304edac",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "fr.yv5b0.barrebatterie": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "7f11b4a95f77c95362754f80",
+  "name": "e2b25ce27b53765ca9d1ef8a",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "fr.yv5b0.hidebar": {
+  "author": "c25dcfd461b983802bed2d15",
+  "description": "6c82bf92702f62781e063954",
+  "name": "446318374bf6e9a28bd8c7f9",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "fr.yv5b0.testtheme": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "6c648d5f3d99f4c5318059bc",
+  "name": "9c7bd923f2eb5fc13a989b52",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "fr.yv5b0.toutfermer": {
+  "author": "8bfeed89f12b48db82b0df7b",
+  "description": "cc19fe5a9c9f7c71e25ccba7",
+  "name": "292fe2edd2c9fe50c3b093c5",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "freeze-last-seen-for-whatsapp": {
+  "author": "f67df894ad31e33226b5fe31",
+  "description": "3f885746340eb5aacff02d48",
+  "name": "d03c7ea677b050a1615fac99",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "glasssnap": {
+  "author": "46085adade2650075f2238b0",
+  "description": "178ba2bddac5beed76465e29",
+  "name": "b2723393c8c2e1b2c89088cb",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "gohu.paddock": {
+  "author": "9d315235eee70f927152d917",
+  "description": "20b8526b0b7a4ef282f880ef",
+  "name": "727e52bae47cbf3af98ba0d1",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "hvrizxn.animeclock": {
+  "author": "59a32dc4e270b2b24edf387e",
+  "description": "72b5be462549f0670cb34b58",
+  "name": "63a7ae96aba45b9ed00e06ba",
+  "section": "15679f313c159588f667f457"
+ },
+ "io.github.elixss.cameraclick": {
+  "author": "880175075088c913c796ea42",
+  "description": "d7f32f410afab9dde96344dc",
+  "name": "eb5cc978c5157381a5287df1",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "io.github.jangcuber.jinsb.animatedsfsymbol": {
+  "author": "36757c3626d5baf803170448",
+  "description": "1e2cb2ee5add78ff9ab0096f",
+  "name": "03b3ae49dc88b1c47f15fcc8",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "io.github.jangcuber.jinsb.doubletaptolock": {
+  "author": "36757c3626d5baf803170448",
+  "description": "717a564adc4d08a8759667e3",
+  "name": "ded81d0a53addf67afe30d6f",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "io.github.jangcuber.jinsb.hidetalklite": {
+  "author": "36757c3626d5baf803170448",
+  "description": "139d7dd18819526ab8297eba",
+  "name": "ed4d40784e7bf418ecb07f0a",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "io.github.jangcuber.jinsb.knockcontrol": {
+  "author": "36757c3626d5baf803170448",
+  "description": "5432b026fc160787b41fe5cc",
+  "name": "0930ada5ef359fe2c18056e9",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "io.github.jangcuber.jinsb.onehandios": {
+  "author": "36757c3626d5baf803170448",
+  "description": "537378a1d944117cbbef4b16",
+  "name": "9554624892141f229333930d",
+  "section": "1179df9849a7454d3d231bc6"
+ },
+ "io.github.jangcuber.jinsb.panoramapages": {
+  "author": "36757c3626d5baf803170448",
+  "description": "629c668330e711ea6358f1d3",
+  "name": "2f2deba6410a3864629bd043",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "io.github.jangcuber.jinsb.pinanim": {
+  "author": "36757c3626d5baf803170448",
+  "description": "db1ffd1fb50e6e8aa9412e68",
+  "name": "a7aac9c31c81a5e42c226c03",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "io.github.jangcuber.jinsb.t9dialer": {
+  "author": "36757c3626d5baf803170448",
+  "description": "1ece3818b7cd5a6bce351e00",
+  "name": "72cd38f4ddc51d08df13aa81",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "io.github.justaiden9.bloom": {
+  "author": "6d318360f4fa7fe2f5c0f6c7",
+  "description": "88df5f8cb1efd0829547edc0",
+  "name": "b841cd60522fe62e5cc7511a",
+  "section": "15679f313c159588f667f457"
+ },
+ "io.github.justaiden9.cove": {
+  "author": "6d318360f4fa7fe2f5c0f6c7",
+  "description": "57d9a3dabbb0a4590a6a4634",
+  "name": "5ae87a24d21c01403cae2984",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "io.github.justaiden9.drift": {
+  "author": "6d318360f4fa7fe2f5c0f6c7",
+  "description": "f973dd2f10e619774ed18303",
+  "name": "17485515de69b3d34c011c77",
+  "section": "15679f313c159588f667f457"
+ },
+ "io.github.justaiden9.driftclips": {
+  "author": "6d318360f4fa7fe2f5c0f6c7",
+  "description": "e7ea5845a7472b1c6559937e",
+  "name": "757903f59419881d883fae64",
+  "section": "15679f313c159588f667f457"
+ },
+ "io.github.justaiden9.snowfall": {
+  "author": "6d318360f4fa7fe2f5c0f6c7",
+  "description": "9f4bdd55b30fb27813ae5e70",
+  "name": "414d4072669a20960b06ff3d",
+  "section": "15679f313c159588f667f457"
+ },
+ "io.github.mattisklein.appinfo": {
+  "author": "1592802c454ba70988cdbc3c",
+  "description": "2a9c617b9b87fedb49d51f2a",
+  "name": "2206178bddaf946a2ac7e6c8",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "io.github.mattisklein.dawn.display": {
+  "author": "1592802c454ba70988cdbc3c",
+  "description": "ebe9324a6301398dc95d5a3e",
+  "name": "d80e00f4502bcf1e7fa3b0cd",
+  "section": "15679f313c159588f667f457"
+ },
+ "io.github.mattisklein.orbitdock": {
+  "author": "1592802c454ba70988cdbc3c",
+  "description": "989f13c74166a93f45661267",
+  "name": "0ebcd0754d015912c648d6a4",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "io.github.mattisklein.seconds.bar": {
+  "author": "1592802c454ba70988cdbc3c",
+  "description": "95cbd339400b301a95df85a0",
+  "name": "89a195cf5b866e53bbeddd81",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "lite.sunbird.discord": {
+  "author": "ea25b75ce8a01ccd7be8fdeb",
+  "description": "a9035076802a09df64ea490f",
+  "name": "f1c0101397ec57c0cd92931f",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "local.aion.native": {
+  "author": "beecdc1fa5139a42e5b015b0",
+  "description": "544fbbda188d56aed68f23ec",
+  "name": "a94653cd0e2b08d61a52e984",
+  "section": "6c3555dbc07ab34138e0b345"
+ },
+ "local.alpine.springboard.prototype": {
+  "author": "beecdc1fa5139a42e5b015b0",
+  "description": "3e6e43b796410156a1c1a260",
+  "name": "dbcdc33859e5100b8bd91a45",
+  "section": "fd982a9d070d7a965557d86d"
+ },
+ "local.appdata.native": {
+  "author": "beecdc1fa5139a42e5b015b0",
+  "description": "7bfd87c01d8908152b28f659",
+  "name": "dc482e9e8bd605ee2a981a62",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "local.clockline.time": {
+  "author": "704c3d34ee62b19c53de0c0c",
+  "description": "b308bdf26c448f833f9cb480",
+  "name": "a31c3022718ffcdc71c5eb0d",
+  "section": "15679f313c159588f667f457"
+ },
+ "local.duobar.capsule.dualsim": {
+  "author": "2529dee3bbebead91fa3237a",
+  "description": "35c219fe01b244f1f17617f6",
+  "name": "51b9feb6242016fe501b93a6",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "local.flexing.inspector": {
+  "author": "beecdc1fa5139a42e5b015b0",
+  "description": "bcba83382c045c684d90ba5e",
+  "name": "f6c46836c6939848022ed8b7",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "local.jinsb.lsseconds": {
+  "author": "36757c3626d5baf803170448",
+  "description": "bc1771c08f9293cae0cd97a5",
+  "name": "f060b7f7553cca584473c189",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "local.nethud.contrast": {
+  "author": "29832f00495a0ceab6864a88",
+  "description": "40da5f419d1137046c5cffe1",
+  "name": "0c9036400b92d276539afaa6",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "local.wechat.antirevoke": {
+  "author": "89680c53a91b1386a051d107",
+  "description": "ee316966cf2a127b5bbd4ee3",
+  "name": "38b0d62696c9e91730fd89ff",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "my.source.islandlyrics": {
+  "author": "bc09906c846bf3721665e15b",
+  "description": "02dfc5b8fed9bd30c189b6ca",
+  "name": "77961e06bc820578a2562b76",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "my.source.momentsoriginal": {
+  "author": "bc09906c846bf3721665e15b",
+  "description": "3d674cb95290fb58b8c6340a",
+  "name": "04a14bb07454633afc1fa0f7",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "my.source.wechatantigroup": {
+  "author": "bc09906c846bf3721665e15b",
+  "description": "de1728956659e6ee818339fb",
+  "name": "90e16643229fbb58ac8d2c4f",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "my.source.wechatantirevoke": {
+  "author": "bc09906c846bf3721665e15b",
+  "description": "767ca7b699e2a87b2e5f1569",
+  "name": "66d580745c23961a4d6fea1f",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "my.source.wechathelper": {
+  "author": "bc09906c846bf3721665e15b",
+  "description": "823a382af6c05fc0a1354b74",
+  "name": "06e5b799b93d7fc8ab6de34f",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "my.source.wechatmsgtime": {
+  "author": "bc09906c846bf3721665e15b",
+  "description": "83fdd3cc6b60887d9f809290",
+  "name": "fe79d1cae1a1b6ce77a2e91a",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "my.source.wechatswipeback": {
+  "author": "bc09906c846bf3721665e15b",
+  "description": "b10b4c795ae8ab1ffacf83e0",
+  "name": "0582a417033378456f50cf1d",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "my.source.wechatvoiceforward": {
+  "author": "bc09906c846bf3721665e15b",
+  "description": "a1276334106e7d8733b460de",
+  "name": "54267b9773c9ba3d937bf82c",
+  "section": "3fb0fdbd3ecabe72c7fbccee"
+ },
+ "noads-for-instagram": {
+  "author": "e7870bee3b2914ce0f39b449",
+  "description": "0602b105c046b8e9e6702752",
+  "name": "41021727ae799b9e448e80c6",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "noads-for-reddit": {
+  "author": "75966ce2270ee6d86d5c0cf8",
+  "description": "4e65fae06d5e40292bc74237",
+  "name": "5cf69c9975f1e8ed7a65d7d0",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "noads-for-spotify": {
+  "author": "f67df894ad31e33226b5fe31",
+  "description": "83c6b382c50f073df4e35318",
+  "name": "1b68f09c4970a773a8fa4945",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ },
+ "pink.rin.batterygif": {
+  "author": "55fbc59275750e5a18cfa32b",
+  "description": "b479eff088fc55d5207f45b4",
+  "name": "065512249308aa99a166ffd9",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "screen-cat": {
+  "author": "b490c33fe3f41da2aaced374",
+  "description": "f6090d419da5f42f131ce0bf",
+  "name": "294d63998dc0d9741e045e20",
+  "section": "a994e3a9ade2434c98e8a2f4"
+ },
+ "springboardaccents.badgetint": {
+  "author": "389e89db4126f3d9115c2c65",
+  "description": "ba7d6552683061c5a194af8f",
+  "name": "7410105becad00fd3ffc27b4",
+  "section": "401b8f4da0f4a286bc8ee423"
+ },
+ "springboardaccents.lowbatteryclock": {
+  "author": "389e89db4126f3d9115c2c65",
+  "description": "98774428599e02cb7d082d4e",
+  "name": "40c9cb605bb5a6206b200e0e",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "springboardaccents.quietbar": {
+  "author": "389e89db4126f3d9115c2c65",
+  "description": "da866c25dcf8c5eaaea8df9c",
+  "name": "ac8e45d1bd6db4791a2a57b3",
+  "section": "794f9060dafff93036e0084b"
+ },
+ "xyz.skitty.ersatz": {
+  "author": "68169c2f2db871b12236c5b3",
+  "description": "2663db2e3e126cb144847b2e",
+  "name": "9f99d6c2a093fab403779ec2",
+  "section": "1572ab4b87c175852cf915a6"
+ },
+ "xyz.skitty.ersatz.settings": {
+  "author": "68169c2f2db871b12236c5b3",
+  "description": "2ea8f656add4b63421dccc0d",
+  "name": "93dbdea3b16f16a9d5d5821b",
+  "section": "fb85d8b23d2c1f67534cebd5"
+ }
+}
