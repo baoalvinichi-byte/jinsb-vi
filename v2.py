@@ -130,6 +130,95 @@ def build(z):
         sync.translate=orig
     cache.update({k:v for k,v in read('terms-vi.json').items() if not k.startswith('@')})
     OUT.mkdir(exist_ok=True)
+    # Verified author downloads. Keep the authors' package bytes and version.
+    pins={
+        "com.adnan120hz.alwaysshowdynamicisland": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.alwaysshowdynamicisland-1.0.0.json",
+            "sha256": "e2a6b68a385152731d57aa993e30e201f7b8d3d242bca8d31fa82648233844e7",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislandcustomphoto": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/6b0e671520d21b2362bcd2fd70692b7ca0341e3c/public/packages/com.adnan120hz.dynamicislandcustomphoto-1.1.1.json",
+            "sha256": "fb09632909121e11451dc4c602f31f0a93672484cbc65baead85e9079f70b7b3",
+            "version": "1.1.1",
+            "source": "1.1.1-zh1"
+        },
+        "com.adnan120hz.dynamicislanddemonslayer": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislanddemonslayer-1.0.0.json",
+            "sha256": "257089302da999ae50998286078794953475f4c0d86e19d64ac9a0e80cd82d97",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislanddetectiveconan": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislanddetectiveconan-1.0.0.json",
+            "sha256": "2edca97c73cd10592aa39918d97f0cfc74ea62d4b9730ee4b9fad1c37a9729aa",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislanddoraemon": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislanddoraemon-1.0.0.json",
+            "sha256": "af905c58ef966bd7cb8a7be5d1325ae463c8f4941f6699a88308dadba620fce2",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislanddragonball": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislanddragonball-1.0.0.json",
+            "sha256": "10a93c5f80ed39a36801f0bbfe60a371e30f48feb4d0187876b9e7fa31839693",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislandjujutsukaisen": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislandjujutsukaisen-1.0.0.json",
+            "sha256": "d6bb5303553cdeee567d7de5e8eb5ebb180a8fd2f433e316337da04321510c92",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislandnaruto": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislandnaruto-1.0.1.json",
+            "sha256": "ad65a2ffdc040f23f1a4df7f38fc99428f26c527ac6f67a90b54c5e3f88d058c",
+            "version": "1.0.1",
+            "source": "1.0.1-zh1"
+        },
+        "com.adnan120hz.dynamicislandonepiece": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislandonepiece-1.0.0.json",
+            "sha256": "6a711cf4cd792d356f22556ec8854eb9a212c566332c9a679d262527ada0090d",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislandpokemon": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislandpokemon-1.0.0.json",
+            "sha256": "533c03d918b54d7aecc888ccc4383b5029941c707ec6879174ceee02b1bdcd70",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislandshinchan": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislandshinchan-1.0.0.json",
+            "sha256": "6927d9590a1e4b55ea0bfe8fb6d5b6f30d7764b06f7552ee089ba8e656063ffe",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "com.adnan120hz.dynamicislandupinipin": {
+            "url": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/614e6b4651ce7b526c364319cb8fd4d1f2a9e210/public/packages/com.adnan120hz.dynamicislandupinipin-1.0.0.json",
+            "sha256": "2469172ac38ff2a7fb18ccef7c3902e7c0b6c33309c7d7040314f6ed69436ad9",
+            "version": "1.0.0",
+            "source": "1.0.0-zh1"
+        },
+        "dev.0ruka.paddock": {
+            "url": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/38f2a083e9efe2844df697cc9b2edb567f4826fd/packages/dev.0ruka.paddock-0.1.7.json",
+            "sha256": "0caf5c79c95e0cbcd9d48dc63e8e7f34e7dbe9dacf6c749095ba15c8d8fc13e0",
+            "version": "0.1.7",
+            "source": "0.1.7-zh1"
+        },
+        "my.source.wechatantigroup": {
+            "url": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/1387ecb6e2818114b43fe89f8895b6f42d97f7cd/packages/my.source.wechatantigroup-1.0.3.json",
+            "sha256": "8846f95042eecc062efda662e537cf562a3e4269fd02044c14b093712b4dcceb",
+            "version": "1.0.3",
+            "source": "1.0.3"
+        }
+    }
+    manifest={r['id']:r for r in json.loads(z.read(base+'sources.json')) if r['id'] in pins}
+    restored=0
     pending=[]
     issues={}
     labels=set()
@@ -138,6 +227,15 @@ def build(z):
         path=base+raw['file'].split('?')[0]
         if path not in z.NameToInfo or z.getinfo(path).file_size>2097152:issues[key]='Missing or too large'
         elif sha(data:=z.read(path))!=raw['sha256'].lower():issues[key]='SHA-256 mismatch'
+        if key in issues and key in pins:
+            pin=pins[key]
+            ref=manifest.get(key,{})
+            if (q['version']==pin['source'] and ref.get('upstream_sha256')==pin['sha256']
+                    and ref.get('upstream_version')==pin['version']):
+                q.update(file=pin['url'],sha256=pin['sha256'],version=pin['version'])
+                del issues[key]
+                restored+=1
+                continue
         if key in issues:
             if prev.get(key,{}).get('file','').startswith(URL+'vi2/'):
                 q.update(prev[key])
@@ -151,7 +249,8 @@ def build(z):
             q['version']=last
         pending.append((p,q))
         labels.update(text_items(p))
-    check(len(pending)>=len(doc['packages'])*0.90,'Too many invalid packages')
+    print('Gói gốc đã đối chiếu:',restored)
+    check(len(pending)+restored>=len(doc['packages'])*0.90,'Too many invalid packages')
     batch(labels,cache)
     for p,q in pending:
         data=localize(p,q,cache)
