@@ -284,7 +284,7 @@ def add_bao(doc,state):
     check(sha(data)==upstream,'PullOver base mismatch')
     p=json.loads(data)
     check(p['id']=='com.johndie.pulloverpro' and key not in state,'Duplicate package')
-    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.3.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Giữ và kéo để xếp ứng dụng. Tay nắm có biểu tượng riêng và kích thước thu gọn tuỳ chỉnh. Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + Sửa để chọn ứng dụng, vuốt ngang để chuyển trang. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
+    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.4.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Giữ và kéo để xếp ứng dụng. Tay nắm thu gọn từ 10 × 20 điểm. Lọc tiện ích hệ thống và trượt trang theo ngón tay. Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + Sửa để chọn ứng dụng, vuốt ngang để chuyển trang. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
     opts=[]
     def opt(k,t,d,*a):
         q=dict(key=k,title=t,default=d)
@@ -295,8 +295,10 @@ def add_bao(doc,state):
     opts.append(dict(kind='note',title='Chỉ bật một bản PullOver. Chạm + Sửa, vuốt trái hoặc phải để đổi trang, chọn biểu tượng rồi nhấn Xong. Tắt Cửa sổ nổi để mở toàn màn hình. Vuốt tắt JinSB sẽ dừng tiện ích.'))
     opt('floatBA','Cửa sổ nổi trên ứng dụng khác',True)
     opt('widthBA','Chiều rộng cửa sổ (%)',80,60,90,5)
-    opt('miniW','Chiều rộng khi thu gọn (điểm)',44,24,48,2)
-    opt('miniH','Chiều cao khi thu gọn (điểm)',54,44,72,2)
+    opt('showSystemBA','Hiện thêm ứng dụng hệ thống',False)
+    opts.append(dict(kind='note',title='Bật Hiện thêm ứng dụng hệ thống nếu ứng dụng Apple cần ghim bị ẩn. Vuốt ngang để chuyển trang, kéo nhẹ rồi thả để quay lại.'))
+    opt('miniW','Chiều rộng khi thu gọn (điểm)',44,10,48,2)
+    opt('miniH','Chiều cao khi thu gọn (điểm)',54,20,72,2)
     opt('idleIcon','Biểu tượng tay nắm khi nghỉ','Lưới nhiều màu',['Lưới nhiều màu','Ứng dụng ghim đầu tiên','Ứng dụng vừa mở'])
     opt('glassTint','Độ tối của kính Dock (%)',18,0,60,2)
     opts.append(dict(kind='note',title='Giữ biểu tượng trên thanh dọc rồi kéo lên hoặc xuống để đổi thứ tự. Thả ở nút chuyển trang để chuyển sang trang bên cạnh. Khi đóng danh sách, thời gian chờ thu gọn được tính lại.'))
@@ -319,7 +321,7 @@ def add_bao(doc,state):
         check(s.count(a)==1,'UI base mismatch: '+a[:38])
         s=s.replace(a,b)
     sub('com.johndie.pullover.jinsb',key+'.settings')
-    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.3.0-BA";')
+    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.4.0-BA";')
     sub(r'把快速切换的应用\n拖到这里打开','Kéo biểu tượng vào đây\\nđể mở toàn màn hình')
     sub('打开 ','Mở ')
     sub('这个应用没能启动。请先打开它一次，再拉出来悬浮。','Không thể khởi chạy. Hãy mở ứng dụng một lần rồi thử lại.')
@@ -358,7 +360,7 @@ function chooseBA(app,full){
     if(ended||cancelled){drag=null;if(ended&&moved[0]*(left()?1:-1)>24)actionBA(pref('swipeBA'));else startIdle();}return true;
   }
   if (!drag.sideways) {''')
-    sub('function closeNow() {','function closeNow() { dismissBA();catalogBA=null;')
+    sub('function closeNow() {','function closeNow() { dismissBA();clearRailBA();catalogBA=null;')
     sub('if (hide && (open || menu)) close();','if(hide)dismissBA(); if (hide && (open || menu)) close();')
     sub('function close() {','function close() { dismissBA();')
     sub('function show() {','function show() { dismissBA();')
@@ -411,8 +413,8 @@ function choicesBA(){
   catalogBA=ids.map((id,i)=>({id,title:names[i]})).filter(a=>typeof a.id==='string' && typeof a.title==='string' && a.title.trim() && a.id!=='com.apple.springboard').sort((a,b)=>a.title.localeCompare(b.title));
   return catalogBA;
 }
-function handleWidthBA(){return nubbed?clamp(Number(pref('miniW'))||44,24,48):50;}
-function handleHeightBA(){return nubbed?clamp(Number(pref('miniH'))||54,44,72):54;}
+function handleWidthBA(){return nubbed?clamp(Number(pref('miniW'))||44,10,48):50;}
+function handleHeightBA(){return nubbed?clamp(Number(pref('miniH'))||54,20,72):54;}
 function makeBadgeBA(){
   const badge=ui.badge=make('UIView').call('initWithFrame:',[0,0,30,30]);
   badge.setUserInteractionEnabled_(false);badge.setBackgroundColor_(color('blackColor'));badge.layer().call('setCornerRadius:',7);
@@ -437,6 +439,7 @@ function sortBA(r){
   const phase=r.state(),p=r.call('locationInView:',ui.backdrop),x=p[0]-b.x,y=p[1]-b.y;
   const i=Math.floor((y-b.top)/b.row);
   if(phase===1){
+    b.dirty=true;
     if(x<0||x>=b.w||i<0||i>=b.ids.length)return;
     ++pendingTap;b.waiting=null;lastTap=0;b.sort={start:i,to:i,y};
     b.view.call('bringSubviewToFront:',b.cells[i]);tick();
@@ -462,12 +465,30 @@ function sortBA(r){
   }
   after(0.01,()=>{if(board===b)panelBA('fav',page);});
 }
+let savedRailBA=null;
+function clearRailBA(){
+  if(savedRailBA){savedRailBA.view.removeFromSuperview();savedRailBA=null;}
+}
+function presentRailBA(b){
+  board=b;b.waiting=null;++idleId;
+  b.hold=gesture('UILongPressGestureRecognizer','hold',ui.backdrop);
+  b.hold.call('setMinimumPressDuration:',0.38);
+  b.pan=gesture('UIPanGestureRecognizer','pan',ui.backdrop);
+  b.view.setHidden_(false);
+  b.view.call('setTransform:',[0.94,0,0,0.94,left()?-14:14,0]);
+  ui.handle.setHidden_(true);ui.backdrop.call('setAlpha:',1);
+  animate(0.16,2,()=>b.view.call('setTransform:',[1,0,0,1,0,0]));
+}
 function dismissBA(){
   ++pendingTap; lastTap=0;
   if(!board)return;
   if(board.hold)ui.backdrop.call('removeGestureRecognizer:',board.hold);
   if(board.pan)ui.backdrop.call('removeGestureRecognizer:',board.pan);
-  board.view.removeFromSuperview(); board=null;setNubbed(false,true);updateBadgeBA();ui.handle.setHidden_(false);
+  clearRailBA();
+  if(board.mode==='fav'&&board.page===0&&!board.sort&&!board.dirty){
+    board.view.setHidden_(true);board.hold=null;board.pan=null;savedRailBA=board;
+  }else board.view.removeFromSuperview();
+  board=null;setNubbed(false,true);updateBadgeBA();ui.handle.setHidden_(false);
   ui.backdrop.setBackgroundColor_(color('blackColor').call('colorWithAlphaComponent:',0.5));
   if(!open)ui.backdrop.call('setAlpha:',0);
   startIdle();
@@ -511,7 +532,42 @@ function pageBA(items,n,count){
   }
   return out;
 }
+function visibleBA(a){
+  if(!/^com[.]apple[.]/i.test(a.id)||pref('showSystemBA'))return true;
+  const key=a.id.slice(10).toLowerCase();
+  if(/^(amsuiauthenticat|appdeletion|appdistribution|applecashsticker|appprotection|appsso|askto|assistivetouch|appclip|screenshot|clipview)/i.test(a.title.replace(/ /g,''))||/^(ảnh màn hình|assistivetouch|app clip)$/i.test(a.title.trim()))return false;
+  if(/(uihost|uiservice|viewservice|authenticationui|extension|stickerpack|screenshotservices|screenshotshell|appclip|assistivetouch|.service$|.remoteui$)/i.test(key))return false;
+  const normal='appstore appleaccount applebooks applestore applemeasure applepodcasts applewallet audiobooks books bridge calculator calendar camera classroom clips clock compass contacts developer facetime files findmy findmyfriends fitness freeform garageband garagebandios health home ibooks imovie invites itunesu itunesstore journal keynote magnifier mail maps measure messages mobileaddressbook mobilecal mobilemail mobileme.fmf1 mobileme.fmip1 mobilenotes mobilephone mobilesafari mobileslideshow mobilesms mobilestocks mobiletimer music news notes numbers pages passbook passwords phone photos podcasts preferences preview reminders safari shortcuts siri stocks support tips translate tv videos voicememos wallet watch weather workoutroutes workout passwordsapp writingtools playgrounds swiftplaygrounds passwords.passwords games imageplayground musicclassical classical passwordsmanager business essentials appleconfigurator remote tvremote itunesremotex shazam testflight mobilekeychain applepasswords apple-store'.split(' ');
+  return normal.includes(key)||/^(iwork[.](keynote|pages|numbers)|appleaccount[.]support|apple[.]support|appledeveloper|store[.]jolly|mobilegarageband|facetime[.]audio|applemusicclassical|applejournal|appleinvites|mobileipod|mobilebackup|appleseed|passwords[.]ios|applewallet|healthapp|mobiletimer-worldclock|fitnessplus|appletv|apple-support)$/i.test(key);
+}
+function slideBA(r,b){
+  if(b.settling)return;
+  const phase=r.state(),delta=r.call('translationInView:',ui.backdrop),dx=delta[0],dy=delta[1];
+  if(!b.sliding&&(Math.abs(dx)<5||Math.abs(dx)<Math.abs(dy)))return;
+  b.sliding=true;
+  const dir=dx<0?1:-1,next=b.page+dir,ok=next>=0&&next<b.pages;
+  const dist=ok?clamp(dx,-b.width,b.width):Math.sign(dx)*Math.min(35,Math.abs(dx)*0.18);
+  if(b.neighbor&&b.dir!==dir){b.neighbor.removeFromSuperview();b.neighbor=null;}
+  if(ok&&!b.neighbor){b.dir=dir;b.neighbor=b.preview(next);}
+  function shift(x){
+    b.grid.call('setTransform:',[1,0,0,1,x,0]);
+    if(b.neighbor)b.neighbor.call('setTransform:',[1,0,0,1,x+dir*b.width,0]);
+  }
+  shift(dist);
+  if(phase<3)return;
+  const velocity=r.call('velocityInView:',ui.backdrop)[0];
+  const flip=phase===3&&ok&&(Math.abs(dx)>b.width*0.26||(-dir*velocity>380&&Math.abs(dx)>10));
+  b.settling=true;
+  animate(0.23,2,()=>shift(flip?-dir*b.width:0));
+  after(0.24,()=>{
+    if(board!==b)return;
+    if(flip){tick();panelBA(b.mode,next);return;}
+    if(b.neighbor)b.neighbor.removeFromSuperview();
+    b.neighbor=null;b.settling=false;b.sliding=false;
+  });
+}
 function swipePageBA(r){
+  if(board&&board.mode==='edit')return slideBA(r,board);
   if(r.state()!==3||!board||board.sort)return;
   const delta=r.call('translationInView:',ui.backdrop), b=board;
   const dx=delta[0],dy=delta[1],v=b.mode==='fav'&&Math.abs(dy)>Math.abs(dx)?dy:dx;
@@ -525,14 +581,15 @@ function panelBA(mode,page){
   ui.backdrop.setBackgroundColor_(color('blackColor').call('colorWithAlphaComponent:',mode==='fav'?0.08:0.23));
   const edit=mode==='edit', recent=mode==='recent', fav=selectedBA();
   if(mode==='fav')return railBA(fav,page);
-  const apps=edit?choicesBA(): (recent?quickSwitchApps(true):fav).map(id=>({id,title:appName(id)}));
+  clearRailBA();
+  const apps=edit?choicesBA().filter(visibleBA): (recent?quickSwitchApps(true):fav).map(id=>({id,title:appName(id)}));
   const width=Math.min(394,W-40), cols=width>=320?4:3, cw=(width-16)/cols;
   const size=Math.min(cw-10,Number(pref('dockSize'))||58), rh=size+(!edit&&pref('hideLabels')?16:35);
   const per=cols*clamp(Math.floor((H-246)/rh),1,4);
   page=Math.max(0,page||0);
   const batch=pageBA(apps,page,per),more=batch.length>per;
   if(!batch.length&&page)return panelBA(mode,page-1);
-  const pages=page+1+(more?1:0),list=batch.slice(0,per), height=110+Math.max(1,Math.ceil(list.length/cols))*rh;
+  const pages=page+1+(more?1:0),list=batch.slice(0,per), height=110+(edit&&(page||more)?per/cols:Math.max(1,Math.ceil(list.length/cols)))*rh;
   const x=(W-width)/2,y=clamp(shownY-height/2,64,H-height-48);
   const view=make('UIView').call('initWithFrame:',[x,y,width,height]);
   view.setUserInteractionEnabled_(false);view.setClipsToBounds_(true);view.layer().call('setCornerRadius:',30);
@@ -541,33 +598,40 @@ function panelBA(mode,page){
   ui.backdrop.addSubview_(view);ui.backdrop.call('setAlpha:',1);
   surfaceBA(view,width,height,true);
   board.pan=gesture('UIPanGestureRecognizer','pan',ui.backdrop);
-  function label(text,rect,pt,tint){
+  function label(text,rect,pt,tint,parent){
     const l=make('UILabel').call('initWithFrame:',rect);l.setText_(String(text));l.setTextAlignment_(1);
     l.setFont_(cls('UIFont').call('systemFontOfSize:',pt));l.setTextColor_(color(tint||'whiteColor'));
-    l.setAdjustsFontSizeToFitWidth_(true);l.call('setMinimumScaleFactor:',0.72);view.addSubview_(l);
+    l.setAdjustsFontSizeToFitWidth_(true);l.call('setMinimumScaleFactor:',0.72);(parent||view).addSubview_(l);
   }
   function button(text,l,t,w,fn){label(text,[l,t,w,46],16,'systemTealColor');hits.push([l,t,w,46,fn]);}
   label(edit?'Chọn ứng dụng':recent?'Gần đây':'Yêu thích',[14,6,width-110,40],19);
   button(edit?'Xong':'+ Sửa',width-94,3,86,()=>edit&&!fav.some(id=>!!iconBA(id))?dismissBA():panelBA(edit?'fav':'edit',0));
   if(!list.length)label(edit?'Không có ứng dụng có biểu tượng':'Nhấn + Sửa để chọn ứng dụng',[12,52,width-24,rh],15);
-  list.forEach((a,i)=>{
+  function makeGrid(items,active){
+    const grid=make('UIView').call('initWithFrame:',[0,0,width,height]);
+    grid.setUserInteractionEnabled_(false);
+    items.forEach((a,i)=>{
     const l=8+i%cols*cw,t=52+Math.floor(i/cols)*rh;
     const img=make('UIImageView').call('initWithFrame:',[l+(cw-size)/2,t+3,size,size]);
-    img.setContentMode_(1);img.setImage_(a.image);view.addSubview_(img);
-    if(!pref('hideLabels')||edit)label(a.title,[l+3,t+size+4,cw-6,rh-size-3],12);
-    if(edit&&fav.includes(a.id))label('✅',[l+cw-29,t,28,28],19);
-    hits.push([l,t,cw,rh,()=>{
+    img.setContentMode_(1);img.setImage_(a.image);grid.addSubview_(img);
+    if(!pref('hideLabels')||edit)label(a.title,[l+3,t+size+4,cw-6,rh-size-3],12,null,grid);
+    if(edit&&fav.includes(a.id))label('✅',[l+cw-29,t,28,28],19,null,grid);
+    if(active)hits.push([l,t,cw,rh,()=>{
       tick();
       if(edit){const next=fav.includes(a.id)?fav.filter(id=>id!==a.id):fav.concat([a.id]);
         state.call('setObject:forKey:',JSON.stringify(next),baKey);favorites=null;panelBA('edit',page);}
       else {dismissBA();chooseBA(a.id);}
     }]);
   });
+    view.addSubview_(grid);return grid;
+  }
+  board.width=width;board.grid=makeGrid(list,true);
+  board.preview=n=>makeGrid(pageBA(apps,n,per).slice(0,per),false);
   const bottom=height-51;
   label((page||more)?'Vuốt ngang · Trang '+(page+1):'Chạm ra ngoài để đóng',[6,bottom,width-12,44],14);
 }
 function hitBA(r){
-  if(!board)return close();if(board.sort)return;
+  if(!board)return close();if(board.sort||board.sliding)return;
   const p=r.call('locationInView:',ui.backdrop),a=p[0]-board.x,b=p[1]-board.y;
   for(const [x,y,w,h,fn] of board.hits)if(a>=x&&a<x+w&&b>=y&&b<y+h)return fn();
   dismissBA();
@@ -581,10 +645,6 @@ function actionBA(v){
 function tapBA(){
   if(open)return close();
   if(board)return dismissBA();
-  if(nubbed){
-    ++idleId;setNubbed(false);const id=++pendingTap;
-    after(0.19,()=>{if(id===pendingTap&&on&&!ui.hidden&&!board&&!open&&!drag&&!menu)panelBA('fav',0);});return;
-  }
   panelBA('fav',0);
 }
 function iconTapBA(app){
@@ -599,7 +659,9 @@ function iconTapBA(app){
   });
 }
 function railBA(fav,page){
-  fav=fav.filter(id=>!!iconBA(id));
+  const signature=JSON.stringify([fav,page||0,shownY,W,H,left()]);
+  if(savedRailBA&&savedRailBA.signature===signature){const cached=savedRailBA;savedRailBA=null;return presentRailBA(cached);}
+  clearRailBA();
   if(!fav.length)return panelBA('edit',0);
   const d=clamp(Number(pref('dockSize'))||60,44,76), w=d+20;
   const showName=!pref('hideLabels'),row=d+(showName?27:12);
@@ -607,7 +669,11 @@ function railBA(fav,page){
   const per=fav.length>cap?Math.max(1,Math.floor((room-144)/row)):cap;
   const pages=Math.ceil(fav.length/per);
   page=clamp(page||0,0,pages-1);
-  const ids=fav.slice(page*per,(page+1)*per),top=pages>1?51:8;
+  const images=new Map();
+  let ids=fav.slice(page*per,(page+1)*per);
+  for(const id of ids)images.set(id,iconBA(id));
+  if(ids.some(id=>!images.get(id)))return railBA(fav.filter(id=>!images.has(id)||images.get(id)),page);
+  const top=pages>1?51:8;
   const h=top+row*ids.length+46+(pages>1?44:0);
   const x=left()?6:W-w-6,y=clamp(shownY+17-h/2,64,H-h-48);
   const view=make('UIView').call('initWithFrame:',[x,y,w,h]),hits=[];
@@ -630,17 +696,14 @@ function railBA(fav,page){
   ids.forEach((id,i)=>{
     const t=top+i*row,cell=block('UIView',[0,t,w,row]),icon=block('UIImageView',[10,5,d,d]);
     cells.push(cell);view.addSubview_(cell);
-    icon.setContentMode_(1);icon.setImage_(iconOf(id));cell.addSubview_(icon);
+    icon.setContentMode_(1);icon.setImage_(images.get(id));cell.addSubview_(icon);
     if(showName)caption(appName(id),d+5,18,11,cell);
     hits.push([0,t,w,row,()=>iconTapBA(id)]);
   });
   if(pages>1)key('⌄',h-90,()=>panelBA('fav',(page+1)%pages));
   key('+ Sửa',h-46,()=>{catalogBA=null;panelBA('edit',0);});
-  board={view,x,y,hits,mode:'fav',page,pages,cells,ids,top,row,per,fav,w,h};++idleId;
-  board.hold=gesture('UILongPressGestureRecognizer','hold',ui.backdrop);
-  board.hold.call('setMinimumPressDuration:',0.38);
-  board.pan=gesture('UIPanGestureRecognizer','pan',ui.backdrop);
-  ui.backdrop.addSubview_(view);ui.backdrop.call('setAlpha:',1);ui.handle.setHidden_(true);
+  ui.backdrop.addSubview_(view);
+  presentRailBA({view,x,y,hits,mode:'fav',page,pages,cells,ids,top,row,per,fav,w,h,signature});
 }
 '''
     check(not parser.parse(s.encode()).root_node.has_error,'UI syntax')
