@@ -272,8 +272,197 @@ def build(z):
     print('V2:',len(pending),'Chờ nguồn sửa:',len(issues),'Cài đặt:',sum(len(p.get('prefs',[]))for p,q in pending))
     write('vi-memory.json',dict(sorted(cache.items())))
     write('vi-pending.json',issues)
+    add_bao(doc,state)
     if old!=doc:write('repo.json',doc)
     if read('source-state.json')!=state:write('source-state.json',state)
+
+# PullOver Pro Bảo Alvinichi • GPL-3.0. UI fork of the pinned Vietnamese release.
+def add_bao(doc,state):
+    key='com.baoalvinichi.pulloverpro'
+    upstream='2331312716cfc153c3ebde4151489fad27338831d91b806db26c56d84411315d'
+    data=(OUT/(upstream+'.json')).read_bytes()
+    check(sha(data)==upstream,'PullOver base mismatch')
+    p=json.loads(data)
+    check(p['id']=='com.johndie.pulloverpro' and key not in state,'Duplicate package')
+    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.0.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Bản thử nghiệm giao diện Việt • Chạm tay nắm để mở Dock yêu thích. Chạm + Sửa để thêm hoặc bỏ ứng dụng. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
+    opts=[]
+    def opt(k,t,d,*a):
+        q=dict(key=k,title=t,default=d)
+        if not a:q.update(kind='switch')
+        elif len(a)==1:q.update(kind='choice',options=a[0])
+        else:q.update(kind='slider',min=a[0],max=a[1],step=a[2])
+        opts.append(q)
+    opts.append(dict(kind='note',title='Chỉ bật một bản PullOver. Chạm + Sửa, chọn các biểu tượng rồi nhấn Xong. Tắt Cửa sổ nổi để mở toàn màn hình. Vuốt tắt JinSB sẽ dừng tiện ích.'))
+    opt('floatBA','Cửa sổ nổi trên ứng dụng khác',True)
+    opt('widthBA','Chiều rộng cửa sổ (%)',80,60,90,5)
+    opt('dockSize','Cỡ biểu tượng yêu thích',58,44,68,2)
+    opt('glass','Hiệu ứng kính mờ kiểu Liquid Glass',True)
+    opt('tintBA','Màu tay nắm','Tự động',['Tự động','Xanh dương','Đỏ','Tím','Xanh lá'])
+    opt('alphaBA','Độ đậm tay nắm (%)',90,25,100,5)
+    actions=['Yêu thích','Chọn ứng dụng','Gần đây','Mở ứng dụng đã ghim','Thu gọn']
+    opt('singleBA','Chạm một lần',actions[0],actions)
+    opt('doubleBA','Chạm hai lần',actions[1],actions)
+    opt('holdBA','Nhấn giữ','Kéo để chọn',['Kéo để chọn']+actions)
+    opt('swipeBA','Vuốt ngang','Mở ứng dụng đã ghim',actions)
+    titles={'recentApps':'Số ứng dụng gần đây','quickSwitchScale':'Độ phóng đại khi kéo chọn','hideLabels':'Ẩn tên ứng dụng','leftHanded':'Đặt tay nắm bên trái','darkHandle':'Tay nắm tối màu','closeOnHome':'Đóng cửa sổ khi về màn hình chính','hideInLandscape':'Ẩn khi xoay ngang','haptics':'Rung phản hồi','aboveKeyboard':'Đưa tay nắm lên trên bàn phím','autoNub':'Tự thu gọn tay nắm','autoNubTime':'Chờ trước khi thu gọn (giây)'}
+    for q in p['prefs']:
+        if q.get('key') in titles:opts.append(dict(q,title=titles[q['key']]))
+    opts.append(dict(kind='note',title='Kéo dọc để đổi vị trí. Khi nhấn giữ ở chế độ kéo chọn, kéo biểu tượng ra giữa màn hình để mở toàn màn hình.'))
+    p['prefs']=opts
+    s=p['script']
+    def sub(a,b):
+        nonlocal s
+        check(s.count(a)==1,'UI base mismatch: '+a[:38])
+        s=s.replace(a,b)
+    sub('com.johndie.pullover.jinsb',key+'.settings')
+    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.0.0-BA";')
+    sub(r'把快速切换的应用\n拖到这里打开','Kéo biểu tượng vào đây\\nđể mở toàn màn hình')
+    sub('打开 ','Mở ')
+    sub('这个应用没能启动。请先打开它一次，再拉出来悬浮。','Không thể khởi chạy. Hãy mở ứng dụng một lần rồi thử lại.')
+    sub('这个应用已经在屏幕上打开了，现在无法拉出来悬浮。','Ứng dụng đang mở trên màn hình này.')
+    sub('const MARGIN = 50;', 'let MARGIN = 50;')
+    sub('function layout() {', '''function layout() {
+  MARGIN=Math.max(50,Math.round(W*(1-(Number(pref('widthBA'))||80)/100)));
+  ui.handle.call('setAlpha:',(Number(pref('alphaBA'))||90)/100);
+  const tint={'Xanh dương':'systemBlueColor','Đỏ':'systemRedColor','Tím':'systemPurpleColor','Xanh lá':'systemGreenColor'}[pref('tintBA')];
+  ui.blur.contentView().setBackgroundColor_(tint?color(tint).call('colorWithAlphaComponent:',0.48):color('clearColor'));
+''')
+    sub('l ? travel() - 30 : 0','l ? travel() - 30 : MARGIN-50')
+    sub('left() ? travel() - 30 : 0','left() ? travel() - 30 : MARGIN-50')
+    sub('left() ? -30 : W - MARGIN','left() ? -30 : W - 50')
+    sub('function quickSwitchApps() {','function quickSwitchApps(recentOnly) {')
+    style=next(line for line in s.splitlines() if '收藏应用' in line)
+    sub(style,'  if (!recentOnly) return selectedBA();')
+    sub('String(__jinVi_de4226745586a7e4("favorites") || "")','String("com.apple.MobileSMS,com.apple.mobilesafari")')
+
+    sub('  const app = menu.apps[menu.row], carried = !!menu.icon, over = menu.over;', '''  const app = menu.apps[menu.row], carried = !!menu.icon, over = menu.over;
+  endMenu();startIdle();if(carried&&!over)return;
+  chooseBA(app,carried);
+}
+function chooseBA(app,full){
+  if(!app)return;
+  const carried=full||!pref('floatBA')||app===frontApp,over=true;
+  if(carried)pin(app);''')
+    sub('if (open) close(); else show();','tapBA();')
+    sub('else if (name === "backdrop") close();','else if (name === "backdrop") hitBA(recognizer);')
+    sub('if (step === 1) showMenu();', '''if (step === 1) {
+    dismissBA(); if(open)return;
+    if(pref('holdBA')==='Kéo để chọn')showMenu();else actionBA(pref('holdBA'));
+  }''')
+    sub('const sideways = open ||', 'dismissBA(); const sideways = open ||')
+    sub('  if (!drag.sideways) {', '''  if(drag.sideways&&!open&&(!pref('floatBA')||pref('swipeBA')!=='Mở ứng dụng đã ghim')){
+    if(ended||cancelled){drag=null;if(ended&&moved[0]*(left()?1:-1)>24)actionBA(pref('swipeBA'));else startIdle();}return true;
+  }
+  if (!drag.sideways) {''')
+    sub('function closeNow() {','function closeNow() { dismissBA();catalogBA=null;')
+    sub('if (hide && (open || menu)) close();','if(hide)dismissBA(); if (hide && (open || menu)) close();')
+    sub('function close() {','function close() { dismissBA();')
+    sub('function show() {','function show() { dismissBA();')
+    sub('ui.handle.setAccessibilityLabel_("PullOver");','ui.handle.setAccessibilityLabel_("PullOver Pro Bảo Alvinichi");')
+    s=s.split('function __jinVi_de4226745586a7e4(key)')[0].replace('__jinVi_de4226745586a7e4(', 'pref(')
+    s+=r'''
+// Giao diện Bảo Alvinichi • 02-01-2027. GPL-3.0, giữ nguyên tác giả gốc.
+let board=null, pendingTap=0, lastTap=0, catalogBA=null;
+const baKey='bao.favorite.ids';
+function selectedBA(){
+  const text=state.call('stringForKey:',baKey);
+  if(text){ try { const a=JSON.parse(String(text)); if(Array.isArray(a))return a; } catch(e){} }
+  return ["com.apple.MobileSMS","com.apple.mobilesafari"];
+}
+function choicesBA(){
+  if(catalogBA)return catalogBA;
+  const all=shared('SBApplicationController'), get=k=>all.call('valueForKeyPath:', 'allInstalledApplications.'+k);
+  const ids=get('bundleIdentifier'), names=get('displayName');
+  if(!Array.isArray(ids)||!Array.isArray(names)||ids.length!==names.length)return [];
+  catalogBA=ids.map((id,i)=>({id,title:names[i]})).filter(a=>typeof a.id==='string' && typeof a.title==='string' && a.title.trim() && a.id!=='com.apple.springboard').sort((a,b)=>a.title.localeCompare(b.title));
+  return catalogBA;
+}
+function dismissBA(){
+  ++pendingTap; lastTap=0;
+  if(!board)return;
+  board.view.removeFromSuperview(); board=null;ui.handle.setHidden_(false);
+  if(!open)ui.backdrop.call('setAlpha:',0);
+  startIdle();
+}
+function panelBA(mode,page){
+  if(!on||!ui||open||menu||ui.hidden)return;
+  dismissBA();
+  const edit=mode==='edit', recent=mode==='recent', fav=selectedBA();
+  const apps=edit?choicesBA(): (recent?quickSwitchApps(true):fav).map(id=>({id,title:appName(id)}));
+  const width=Math.min(394,W-40), cols=width>=320?4:3, cw=(width-16)/cols;
+  const size=Math.min(cw-10,Number(pref('dockSize'))||58), rh=size+(pref('hideLabels')?16:35);
+  const per=cols*clamp(Math.floor((H-246)/rh),1,4), pages=Math.max(1,Math.ceil(apps.length/per));
+  page=clamp(page||0,0,pages-1);
+  const list=apps.slice(page*per,(page+1)*per), height=110+Math.max(1,Math.ceil(list.length/cols))*rh;
+  const x=(W-width)/2,y=clamp(shownY-height/2,64,H-height-48);
+  const view=make('UIView').call('initWithFrame:',[x,y,width,height]);
+  view.setUserInteractionEnabled_(false);view.setClipsToBounds_(true);view.layer().call('setCornerRadius:',30);
+  const hits=[];
+  board={view,x,y,hits};++idleId;setNubbed(false);ui.handle.setHidden_(true);
+  ui.backdrop.addSubview_(view);ui.backdrop.call('setAlpha:',1);
+  const effect=cls('UIBlurEffect').call('effectWithStyle:',pref('glass')?17:2);
+  const bg=make('UIVisualEffectView').call('initWithEffect:',effect);
+  bg.call('setFrame:',[0,0,width,height]);view.addSubview_(bg);
+  function label(text,rect,pt,tint){
+    const l=make('UILabel').call('initWithFrame:',rect);l.setText_(String(text));l.setTextAlignment_(1);
+    l.setFont_(cls('UIFont').call('systemFontOfSize:',pt));l.setTextColor_(color(tint||'whiteColor'));
+    l.setAdjustsFontSizeToFitWidth_(true);l.call('setMinimumScaleFactor:',0.72);view.addSubview_(l);
+  }
+  function button(text,l,t,w,fn){label(text,[l,t,w,46],16,'systemTealColor');hits.push([l,t,w,46,fn]);}
+  label(edit?'Chọn ứng dụng':recent?'Gần đây':'Yêu thích',[14,6,width-110,40],19);
+  button(edit?'Xong':'+ Sửa',width-94,3,86,()=>panelBA(edit?'fav':'edit',0));
+  if(!list.length)label(edit?'Chưa đọc được danh sách':'Nhấn + Sửa để chọn ứng dụng',[12,52,width-24,rh],15);
+  list.forEach((a,i)=>{
+    const l=8+i%cols*cw,t=52+Math.floor(i/cols)*rh;
+    const img=make('UIImageView').call('initWithFrame:',[l+(cw-size)/2,t+3,size,size]);
+    img.setContentMode_(1);img.setImage_(iconOf(a.id));view.addSubview_(img);
+    if(!pref('hideLabels')||edit)label(a.title,[l+3,t+size+4,cw-6,rh-size-3],12);
+    if(edit&&fav.includes(a.id))label('✅',[l+cw-29,t,28,28],19);
+    hits.push([l,t,cw,rh,()=>{
+      tick();
+      if(edit){const next=fav.includes(a.id)?fav.filter(id=>id!==a.id):fav.concat([a.id]);
+        state.call('setObject:forKey:',JSON.stringify(next),baKey);favorites=null;panelBA('edit',page);}
+      else {dismissBA();chooseBA(a.id);}
+    }]);
+  });
+  const bottom=height-51;
+  if(page)button('‹ Trước',4,bottom,76,()=>panelBA(mode,page-1));
+  if(page+1<pages)button('Sau ›',width-80,bottom,76,()=>panelBA(mode,page+1));
+  button('Đóng · '+(page+1)+'/'+pages,80,bottom,width-160,dismissBA);
+}
+function hitBA(r){
+  if(!board)return close();
+  const p=r.call('locationInView:',ui.backdrop),a=p[0]-board.x,b=p[1]-board.y;
+  for(const [x,y,w,h,fn] of board.hits)if(a>=x&&a<x+w&&b>=y&&b<y+h)return fn();
+  dismissBA();
+}
+function actionBA(v){
+  if(v==='Chọn ứng dụng'){catalogBA=null;return panelBA('edit',0);}
+  if(v==='Mở ứng dụng đã ghim')return chooseBA(pinned);
+  if(v==='Thu gọn')return setNubbed(true);
+  panelBA(v==='Gần đây'?'recent':'fav',0);
+}
+function tapBA(){
+  if(open)return close();
+  if(board)return dismissBA();
+  const now=Date.now();
+  if(lastTap&&now-lastTap<290){++pendingTap;lastTap=0;return actionBA(pref('doubleBA'));}
+  lastTap=now;const id=++pendingTap;
+  after(0.30,()=>{if(id===pendingTap&&on&&!ui.hidden&&!drag&&!open){lastTap=0;actionBA(pref('singleBA'));}});
+}
+'''
+    check(not parser.parse(s.encode()).root_node.has_error,'UI syntax')
+    p['script']=s
+    out=(json.dumps(p,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    h=sha(out)
+    dest=OUT/(h+'.json')
+    dest.write_bytes(out)
+    row={k:v for k,v in p.items() if k not in ('script','prefs')}
+    row.update(file=URL+dest.as_posix(),sha256=h)
+    doc['packages'].insert(0,row)
+    state[key]={}
+    print('PullOver Pro Bảo Alvinichi',len(opts),h)
+
 if __name__=='__main__':
     with tempfile.TemporaryDirectory() as d:
         archive=Path(d)/'source.zip'
