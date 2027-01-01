@@ -1,0 +1,71 @@
+name: Cyanide tiếng Việt
+on:
+  schedule:
+    - cron: '37 5,11,17,23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cyanide.yml']
+permissions:
+  contents: write
+concurrency: cyanide-vi
+jobs:
+  catalog:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Việt hoá danh mục giao diện MinePlayer16
+        run: |
+          python - <<'PY'
+          import json, re, hashlib, subprocess
+          from pathlib import Path
+          from sync import translate
+          root='https://raw.githubusercontent.com/MinePlayer16/MinePlayer16.github.io/refs/heads/main/'
+          def fetch(url):
+              return subprocess.check_output(['curl','-fsS','--retry','3','--max-time','30','--max-filesize','2097152',url])
+          src=json.loads(fetch(root+'repotweaks.json'))
+          names={'Hide Dock':'Ẩn Dock','Hide Home Bar':'Ẩn thanh Home','Dock Color':'Màu nền Dock','Hide Search Pill':'Ẩn nút Tìm kiếm','Floating Icons':'Biểu tượng lơ lửng'}
+          desc={
+              'eb1efc310aa7':'Ẩn cả nền và biểu tượng trên Dock. Hãy chuyển các biểu tượng ra Màn hình chính trước khi áp dụng. Khởi động lại SpringBoard để khôi phục.',
+              'c3ca4fd9854a':'Ẩn thanh Home ở cạnh dưới màn hình. Sau khi áp dụng, hãy khởi động lại SpringBoard để làm mới bộ nhớ đệm giao diện.',
+              '63759bc62ccc':'Chọn màu nền cho Dock. Hỗ trợ iOS 26 trở xuống.',
+              '3d7bcc56fb8d':'Ẩn nút Tìm kiếm trên Màn hình chính. Tác giả mới thử trên iOS 18 trở xuống.',
+              'd355f9b4614b':'Tạo hiệu ứng lơ lửng nhẹ cho biểu tượng trên Màn hình chính và Dock. Có thể chỉnh chuyển động, góc xoay và kích thước.'}
+          rows=[]
+          seen=set()
+          for item in src['tweaks']:
+              name=item['name']
+              if name not in names and not re.search(r'(?i)\b(dock|icons?|wallpaper|home bar|search pill|animation|status bar|clock|page dots)\b',name): continue
+              url=item['scriptURL']
+              assert url.startswith(root+'tweaks/') and re.fullmatch(r'[a-zA-Z0-9_-]+[.]js',url.split('/')[-1]) and url.count('/')==root.count('/')+1
+              assert item['id'] and item['id'] not in seen and item['version']
+              seen.add(item['id'])
+              assert fetch(url).strip() and len(rows)<100
+              row={k:item[k] for k in ('id','version','author','symbol','scriptURL') if k in item}
+              row['name']=names.get(name) or translate(name)
+              en=item.get('description','')
+              row['description']=desc.get(hashlib.sha256(en.encode()).hexdigest()[:12]) or translate(en)
+              rows.append(row)
+          assert rows
+          print('Tổng số tweak giao diện:',len(rows))
+          doc=dict(repoName='Bảo Alvinichi · Cyanide tiếng Việt',author='Bảo Alvinichi · MinePlayer16',tweaks=rows)
+          Path('cyanide.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - name: Chỉ cập nhật cyanide.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- cyanide.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Đồng bộ Cyanide tiếng Việt' -- cyanide.json
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
