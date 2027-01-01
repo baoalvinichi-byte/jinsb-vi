@@ -284,7 +284,7 @@ def add_bao(doc,state):
     check(sha(data)==upstream,'PullOver base mismatch')
     p=json.loads(data)
     check(p['id']=='com.johndie.pulloverpro' and key not in state,'Duplicate package')
-    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.0.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Bản thử nghiệm giao diện Việt • Chạm tay nắm để mở Dock yêu thích. Chạm + Sửa để thêm hoặc bỏ ứng dụng. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
+    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.1.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Thanh Liquid Glass dọc • Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + Sửa để thêm hoặc bỏ ứng dụng. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
     opts=[]
     def opt(k,t,d,*a):
         q=dict(key=k,title=t,default=d)
@@ -295,13 +295,12 @@ def add_bao(doc,state):
     opts.append(dict(kind='note',title='Chỉ bật một bản PullOver. Chạm + Sửa, chọn các biểu tượng rồi nhấn Xong. Tắt Cửa sổ nổi để mở toàn màn hình. Vuốt tắt JinSB sẽ dừng tiện ích.'))
     opt('floatBA','Cửa sổ nổi trên ứng dụng khác',True)
     opt('widthBA','Chiều rộng cửa sổ (%)',80,60,90,5)
-    opt('dockSize','Cỡ biểu tượng yêu thích',58,44,68,2)
-    opt('glass','Hiệu ứng kính mờ kiểu Liquid Glass',True)
+    opt('dockSize','Cỡ biểu tượng thanh dọc',60,44,76,2)
+    opt('glass','Thanh dọc Liquid Glass',True)
     opt('tintBA','Màu tay nắm','Tự động',['Tự động','Xanh dương','Đỏ','Tím','Xanh lá'])
     opt('alphaBA','Độ đậm tay nắm (%)',90,25,100,5)
     actions=['Yêu thích','Chọn ứng dụng','Gần đây','Mở ứng dụng đã ghim','Thu gọn']
-    opt('singleBA','Chạm một lần',actions[0],actions)
-    opt('doubleBA','Chạm hai lần',actions[1],actions)
+    opts.append(dict(kind='note',title='Chạm tay nắm để xem thanh dọc. Chạm một lần vào biểu tượng để mở cửa sổ nổi. Chạm nhanh hai lần trên cùng biểu tượng để mở toàn màn hình. Chạm ra ngoài để đóng.'))
     opt('holdBA','Nhấn giữ','Kéo để chọn',['Kéo để chọn']+actions)
     opt('swipeBA','Vuốt ngang','Mở ứng dụng đã ghim',actions)
     titles={'recentApps':'Số ứng dụng gần đây','quickSwitchScale':'Độ phóng đại khi kéo chọn','hideLabels':'Ẩn tên ứng dụng','leftHanded':'Đặt tay nắm bên trái','darkHandle':'Tay nắm tối màu','closeOnHome':'Đóng cửa sổ khi về màn hình chính','hideInLandscape':'Ẩn khi xoay ngang','haptics':'Rung phản hồi','aboveKeyboard':'Đưa tay nắm lên trên bàn phím','autoNub':'Tự thu gọn tay nắm','autoNubTime':'Chờ trước khi thu gọn (giây)'}
@@ -315,7 +314,7 @@ def add_bao(doc,state):
         check(s.count(a)==1,'UI base mismatch: '+a[:38])
         s=s.replace(a,b)
     sub('com.johndie.pullover.jinsb',key+'.settings')
-    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.0.0-BA";')
+    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.1.0-BA";')
     sub(r'把快速切换的应用\n拖到这里打开','Kéo biểu tượng vào đây\\nđể mở toàn màn hình')
     sub('打开 ','Mở ')
     sub('这个应用没能启动。请先打开它一次，再拉出来悬浮。','Không thể khởi chạy. Hãy mở ứng dụng một lần rồi thử lại.')
@@ -388,9 +387,10 @@ function panelBA(mode,page){
   if(!on||!ui||open||menu||ui.hidden)return;
   dismissBA();
   const edit=mode==='edit', recent=mode==='recent', fav=selectedBA();
+  if(mode==='fav')return railBA(fav,page);
   const apps=edit?choicesBA(): (recent?quickSwitchApps(true):fav).map(id=>({id,title:appName(id)}));
   const width=Math.min(394,W-40), cols=width>=320?4:3, cw=(width-16)/cols;
-  const size=Math.min(cw-10,Number(pref('dockSize'))||58), rh=size+(pref('hideLabels')?16:35);
+  const size=Math.min(cw-10,Number(pref('dockSize'))||58), rh=size+(!edit&&pref('hideLabels')?16:35);
   const per=cols*clamp(Math.floor((H-246)/rh),1,4), pages=Math.max(1,Math.ceil(apps.length/per));
   page=clamp(page||0,0,pages-1);
   const list=apps.slice(page*per,(page+1)*per), height=110+Math.max(1,Math.ceil(list.length/cols))*rh;
@@ -410,7 +410,7 @@ function panelBA(mode,page){
   }
   function button(text,l,t,w,fn){label(text,[l,t,w,46],16,'systemTealColor');hits.push([l,t,w,46,fn]);}
   label(edit?'Chọn ứng dụng':recent?'Gần đây':'Yêu thích',[14,6,width-110,40],19);
-  button(edit?'Xong':'+ Sửa',width-94,3,86,()=>panelBA(edit?'fav':'edit',0));
+  button(edit?'Xong':'+ Sửa',width-94,3,86,()=>edit&&!fav.length?dismissBA():panelBA(edit?'fav':'edit',0));
   if(!list.length)label(edit?'Chưa đọc được danh sách':'Nhấn + Sửa để chọn ứng dụng',[12,52,width-24,rh],15);
   list.forEach((a,i)=>{
     const l=8+i%cols*cw,t=52+Math.floor(i/cols)*rh;
@@ -445,10 +445,64 @@ function actionBA(v){
 function tapBA(){
   if(open)return close();
   if(board)return dismissBA();
-  const now=Date.now();
-  if(lastTap&&now-lastTap<290){++pendingTap;lastTap=0;return actionBA(pref('doubleBA'));}
-  lastTap=now;const id=++pendingTap;
-  after(0.30,()=>{if(id===pendingTap&&on&&!ui.hidden&&!drag&&!open){lastTap=0;actionBA(pref('singleBA'));}});
+  panelBA('fav',0);
+}
+function iconTapBA(app){
+  const b=board,now=Date.now();
+  if(!b)return;
+  if(b.waiting===app&&now-lastTap<=300){dismissBA();chooseBA(app,true);return;}
+  lastTap=now;b.waiting=app;
+  const token=++pendingTap;
+  after(0.31,()=>{
+    if(token!==pendingTap||board!==b||!on||ui.hidden||open||drag)return;
+    dismissBA();chooseBA(app,false);
+  });
+}
+function railBA(fav,page){
+  if(!fav.length)return panelBA('edit',0);
+  const d=clamp(Number(pref('dockSize'))||60,44,76), w=d+20;
+  const showName=!pref('hideLabels'),row=d+(showName?27:12);
+  const room=H-126,cap=Math.max(1,Math.floor((room-54)/row));
+  const per=fav.length>cap?Math.max(1,Math.floor((room-144)/row)):cap;
+  const pages=Math.ceil(fav.length/per);
+  page=clamp(page||0,0,pages-1);
+  const ids=fav.slice(page*per,(page+1)*per),top=pages>1?51:8;
+  const h=top+row*ids.length+46+(pages>1?44:0);
+  const x=left()?6:W-w-6,y=clamp(shownY+17-h/2,64,H-h-48);
+  const view=make('UIView').call('initWithFrame:',[x,y,w,h]),hits=[];
+  view.setUserInteractionEnabled_(false);view.setClipsToBounds_(true);
+  const radius=Math.min(w/2,34);
+  view.layer().call('setCornerRadius:',radius);
+  function block(kind,frame){return make(kind).call('initWithFrame:',frame);}
+  function tint(c,a){return color(c).call('colorWithAlphaComponent:',a);}
+  const glass=pref('glass');
+  let effect=null;
+  if(glass){try{const g=cls('UIGlassEffect');if(g&&has(g,'effectWithStyle:'))effect=g.call('effectWithStyle:',0);}catch(e){}}
+  if(!effect)effect=cls('UIBlurEffect').call('effectWithStyle:',glass?16:2);
+  const bg=make('UIVisualEffectView').call('initWithEffect:',effect);
+  bg.call('setFrame:',[0,0,w,h]);view.addSubview_(bg);
+  if(glass){
+    const shine=block('UIView',[1,1,w-2,h-2]);shine.layer().call('setCornerRadius:',radius-1);
+    shine.setBackgroundColor_(tint('whiteColor',0.10));view.addSubview_(shine);
+    const glint=block('UIView',[w*0.29,2,w*0.42,1]);glint.setBackgroundColor_(tint('whiteColor',0.65));view.addSubview_(glint);
+  }
+  function caption(title,t,height,pt){
+    const l=block('UILabel',[4,t,w-8,height]);l.setText_(String(title));l.setTextAlignment_(1);
+    l.setFont_(cls('UIFont').call('systemFontOfSize:',pt));l.setTextColor_(color(glass?'labelColor':'whiteColor'));
+    l.setAdjustsFontSizeToFitWidth_(true);l.call('setMinimumScaleFactor:',0.7);view.addSubview_(l);
+  }
+  function key(title,t,fn){caption(title,t,44,15);hits.push([0,t,w,44,fn]);}
+  if(pages>1)key('⌃ '+(page+1)+'/'+pages,6,()=>panelBA('fav',(page+pages-1)%pages));
+  ids.forEach((id,i)=>{
+    const t=top+i*row,icon=block('UIImageView',[10,t+5,d,d]);
+    icon.setContentMode_(1);icon.setImage_(iconOf(id));view.addSubview_(icon);
+    if(showName)caption(appName(id),t+d+5,18,11);
+    hits.push([0,t,w,row,()=>iconTapBA(id)]);
+  });
+  if(pages>1)key('⌄',h-90,()=>panelBA('fav',(page+1)%pages));
+  key('+ Sửa',h-46,()=>{catalogBA=null;panelBA('edit',0);});
+  board={view,x,y,hits};++idleId;
+  ui.backdrop.addSubview_(view);ui.backdrop.call('setAlpha:',1);ui.handle.setHidden_(true);
 }
 '''
     check(not parser.parse(s.encode()).root_node.has_error,'UI syntax')
