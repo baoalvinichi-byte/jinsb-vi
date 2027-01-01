@@ -284,7 +284,7 @@ def add_bao(doc,state):
     check(sha(data)==upstream,'PullOver base mismatch')
     p=json.loads(data)
     check(p['id']=='com.johndie.pulloverpro' and key not in state,'Duplicate package')
-    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.1.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Thanh Liquid Glass dọc • Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + Sửa để thêm hoặc bỏ ứng dụng. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
+    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.2.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Thanh Liquid Glass dọc • Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + Sửa để chọn ứng dụng, vuốt ngang để chuyển trang. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
     opts=[]
     def opt(k,t,d,*a):
         q=dict(key=k,title=t,default=d)
@@ -292,11 +292,11 @@ def add_bao(doc,state):
         elif len(a)==1:q.update(kind='choice',options=a[0])
         else:q.update(kind='slider',min=a[0],max=a[1],step=a[2])
         opts.append(q)
-    opts.append(dict(kind='note',title='Chỉ bật một bản PullOver. Chạm + Sửa, chọn các biểu tượng rồi nhấn Xong. Tắt Cửa sổ nổi để mở toàn màn hình. Vuốt tắt JinSB sẽ dừng tiện ích.'))
+    opts.append(dict(kind='note',title='Chỉ bật một bản PullOver. Chạm + Sửa, vuốt trái hoặc phải để đổi trang, chọn biểu tượng rồi nhấn Xong. Tắt Cửa sổ nổi để mở toàn màn hình. Vuốt tắt JinSB sẽ dừng tiện ích.'))
     opt('floatBA','Cửa sổ nổi trên ứng dụng khác',True)
     opt('widthBA','Chiều rộng cửa sổ (%)',80,60,90,5)
     opt('dockSize','Cỡ biểu tượng thanh dọc',60,44,76,2)
-    opt('glass','Thanh dọc Liquid Glass',True)
+    opt('glass','Liquid Glass cho toàn bộ bảng nổi',True)
     opt('tintBA','Màu tay nắm','Tự động',['Tự động','Xanh dương','Đỏ','Tím','Xanh lá'])
     opt('alphaBA','Độ đậm tay nắm (%)',90,25,100,5)
     actions=['Yêu thích','Chọn ứng dụng','Gần đây','Mở ứng dụng đã ghim','Thu gọn']
@@ -314,7 +314,7 @@ def add_bao(doc,state):
         check(s.count(a)==1,'UI base mismatch: '+a[:38])
         s=s.replace(a,b)
     sub('com.johndie.pullover.jinsb',key+'.settings')
-    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.1.0-BA";')
+    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.2.0-BA";')
     sub(r'把快速切换的应用\n拖到这里打开','Kéo biểu tượng vào đây\\nđể mở toàn màn hình')
     sub('打开 ','Mở ')
     sub('这个应用没能启动。请先打开它一次，再拉出来悬浮。','Không thể khởi chạy. Hãy mở ứng dụng một lần rồi thử lại.')
@@ -358,6 +358,13 @@ function chooseBA(app,full){
     sub('function close() {','function close() { dismissBA();')
     sub('function show() {','function show() { dismissBA();')
     sub('ui.handle.setAccessibilityLabel_("PullOver");','ui.handle.setAccessibilityLabel_("PullOver Pro Bảo Alvinichi");')
+    # Common glass surfaces and a page gesture limited to the open panel.
+    blur=next(line for line in s.splitlines() if 'ui.blur.setEffect_' in line)
+    sub(blur,"  ui.blur.setEffect_(glassBA(!!pref('darkHandle')));")
+    sub('else if (name === "pan") panned(recognizer);','else if (name === "pan") {if(board)swipePageBA(recognizer);else panned(recognizer);}')
+    sub('view.setBackgroundColor_(color("secondarySystemBackgroundColor"));', '''view.setClipsToBounds_(true); view.layer().call('setCornerRadius:',16);
+  surfaceBA(view,HANDLE[0],height,false);''')
+    sub('row.setBackgroundColor_(color("secondarySystemBackgroundColor"));', '''row.setBackgroundColor_(color('clearColor'));''')
     s=s.split('function __jinVi_de4226745586a7e4(key)')[0].replace('__jinVi_de4226745586a7e4(', 'pref(')
     s+=r'''
 // Giao diện Bảo Alvinichi • 02-01-2027. GPL-3.0, giữ nguyên tác giả gốc.
@@ -379,9 +386,55 @@ function choicesBA(){
 function dismissBA(){
   ++pendingTap; lastTap=0;
   if(!board)return;
+  if(board.pan)ui.backdrop.call('removeGestureRecognizer:',board.pan);
   board.view.removeFromSuperview(); board=null;ui.handle.setHidden_(false);
   if(!open)ui.backdrop.call('setAlpha:',0);
   startIdle();
+}
+function glassBA(dark){
+  if(pref('glass')){
+    try{const g=cls('UIGlassEffect');if(g&&has(g,'effectWithStyle:')){
+      const fx=g.call('effectWithStyle:',0);if(fx)return fx;
+    }}catch(e){}
+  }
+  return cls('UIBlurEffect').call('effectWithStyle:',pref('glass')?(dark?17:16):(dark?2:4));
+}
+function surfaceBA(view,w,h,dark){
+  const bg=make('UIVisualEffectView').call('initWithEffect:',glassBA(dark));
+  bg.call('setFrame:',[0,0,w,h]);bg.setUserInteractionEnabled_(false);view.addSubview_(bg);
+  if(pref('glass')){
+    const layer=make('UIView').call('initWithFrame:',[0,0,w,h]);
+    layer.setBackgroundColor_(color(dark?'blackColor':'whiteColor').call('colorWithAlphaComponent:',dark?0.46:0.12));
+    layer.setUserInteractionEnabled_(false);view.addSubview_(layer);
+    const edge=make('UIView').call('initWithFrame:',[w*0.20,2,w*0.6,1]);
+    edge.setBackgroundColor_(color('whiteColor').call('colorWithAlphaComponent:',0.55));view.addSubview_(edge);
+  }
+}
+function iconBA(id){
+  try{const img=iconOf(id);if(!img)return null;
+    const dim=img.call('size');if(Array.isArray(dim)&&(!(dim[0]>0)||!(dim[1]>0)))return null;
+    return img;
+  }catch(e){return null;}
+}
+function pageBA(items,n,count){
+  const out=[],start=n*count;
+  let index=0;
+  for(const item of items){
+    if(item.ok===false)continue;
+    if(item.ok&&index<start){index++;continue;}
+    const image=iconBA(item.id);item.ok=!!image;
+    if(!image||index++<start)continue;
+    out.push({id:item.id,title:item.title,image});if(out.length>count)break;
+  }
+  return out;
+}
+function swipePageBA(r){
+  if(r.state()!==3||!board)return;
+  const delta=r.call('translationInView:',ui.backdrop), b=board;
+  const dx=delta[0],dy=delta[1],v=b.mode==='fav'&&Math.abs(dy)>Math.abs(dx)?dy:dx;
+  if(Math.abs(v)<26||(b.mode!=='fav'&&Math.abs(dx)<Math.abs(dy)))return;
+  const target=b.page+(v<0?1:-1);
+  if(target>=0&&target<b.pages){tick();panelBA(b.mode,target);}
 }
 function panelBA(mode,page){
   if(!on||!ui||open||menu||ui.hidden)return;
@@ -391,18 +444,19 @@ function panelBA(mode,page){
   const apps=edit?choicesBA(): (recent?quickSwitchApps(true):fav).map(id=>({id,title:appName(id)}));
   const width=Math.min(394,W-40), cols=width>=320?4:3, cw=(width-16)/cols;
   const size=Math.min(cw-10,Number(pref('dockSize'))||58), rh=size+(!edit&&pref('hideLabels')?16:35);
-  const per=cols*clamp(Math.floor((H-246)/rh),1,4), pages=Math.max(1,Math.ceil(apps.length/per));
-  page=clamp(page||0,0,pages-1);
-  const list=apps.slice(page*per,(page+1)*per), height=110+Math.max(1,Math.ceil(list.length/cols))*rh;
+  const per=cols*clamp(Math.floor((H-246)/rh),1,4);
+  page=Math.max(0,page||0);
+  const batch=pageBA(apps,page,per),more=batch.length>per;
+  if(!batch.length&&page)return panelBA(mode,page-1);
+  const pages=page+1+(more?1:0),list=batch.slice(0,per), height=110+Math.max(1,Math.ceil(list.length/cols))*rh;
   const x=(W-width)/2,y=clamp(shownY-height/2,64,H-height-48);
   const view=make('UIView').call('initWithFrame:',[x,y,width,height]);
   view.setUserInteractionEnabled_(false);view.setClipsToBounds_(true);view.layer().call('setCornerRadius:',30);
   const hits=[];
-  board={view,x,y,hits};++idleId;setNubbed(false);ui.handle.setHidden_(true);
+  board={view,x,y,hits,mode,page,pages};++idleId;setNubbed(false);ui.handle.setHidden_(true);
   ui.backdrop.addSubview_(view);ui.backdrop.call('setAlpha:',1);
-  const effect=cls('UIBlurEffect').call('effectWithStyle:',pref('glass')?17:2);
-  const bg=make('UIVisualEffectView').call('initWithEffect:',effect);
-  bg.call('setFrame:',[0,0,width,height]);view.addSubview_(bg);
+  surfaceBA(view,width,height,true);
+  board.pan=gesture('UIPanGestureRecognizer','pan',ui.backdrop);
   function label(text,rect,pt,tint){
     const l=make('UILabel').call('initWithFrame:',rect);l.setText_(String(text));l.setTextAlignment_(1);
     l.setFont_(cls('UIFont').call('systemFontOfSize:',pt));l.setTextColor_(color(tint||'whiteColor'));
@@ -410,12 +464,12 @@ function panelBA(mode,page){
   }
   function button(text,l,t,w,fn){label(text,[l,t,w,46],16,'systemTealColor');hits.push([l,t,w,46,fn]);}
   label(edit?'Chọn ứng dụng':recent?'Gần đây':'Yêu thích',[14,6,width-110,40],19);
-  button(edit?'Xong':'+ Sửa',width-94,3,86,()=>edit&&!fav.length?dismissBA():panelBA(edit?'fav':'edit',0));
-  if(!list.length)label(edit?'Chưa đọc được danh sách':'Nhấn + Sửa để chọn ứng dụng',[12,52,width-24,rh],15);
+  button(edit?'Xong':'+ Sửa',width-94,3,86,()=>edit&&!fav.some(id=>!!iconBA(id))?dismissBA():panelBA(edit?'fav':'edit',0));
+  if(!list.length)label(edit?'Không có ứng dụng có biểu tượng':'Nhấn + Sửa để chọn ứng dụng',[12,52,width-24,rh],15);
   list.forEach((a,i)=>{
     const l=8+i%cols*cw,t=52+Math.floor(i/cols)*rh;
     const img=make('UIImageView').call('initWithFrame:',[l+(cw-size)/2,t+3,size,size]);
-    img.setContentMode_(1);img.setImage_(iconOf(a.id));view.addSubview_(img);
+    img.setContentMode_(1);img.setImage_(a.image);view.addSubview_(img);
     if(!pref('hideLabels')||edit)label(a.title,[l+3,t+size+4,cw-6,rh-size-3],12);
     if(edit&&fav.includes(a.id))label('✅',[l+cw-29,t,28,28],19);
     hits.push([l,t,cw,rh,()=>{
@@ -426,9 +480,7 @@ function panelBA(mode,page){
     }]);
   });
   const bottom=height-51;
-  if(page)button('‹ Trước',4,bottom,76,()=>panelBA(mode,page-1));
-  if(page+1<pages)button('Sau ›',width-80,bottom,76,()=>panelBA(mode,page+1));
-  button('Đóng · '+(page+1)+'/'+pages,80,bottom,width-160,dismissBA);
+  label((page||more)?'Vuốt ngang · Trang '+(page+1):'Chạm ra ngoài để đóng',[6,bottom,width-12,44],14);
 }
 function hitBA(r){
   if(!board)return close();
@@ -459,6 +511,7 @@ function iconTapBA(app){
   });
 }
 function railBA(fav,page){
+  fav=fav.filter(id=>!!iconBA(id));
   if(!fav.length)return panelBA('edit',0);
   const d=clamp(Number(pref('dockSize'))||60,44,76), w=d+20;
   const showName=!pref('hideLabels'),row=d+(showName?27:12);
@@ -476,16 +529,7 @@ function railBA(fav,page){
   function block(kind,frame){return make(kind).call('initWithFrame:',frame);}
   function tint(c,a){return color(c).call('colorWithAlphaComponent:',a);}
   const glass=pref('glass');
-  let effect=null;
-  if(glass){try{const g=cls('UIGlassEffect');if(g&&has(g,'effectWithStyle:'))effect=g.call('effectWithStyle:',0);}catch(e){}}
-  if(!effect)effect=cls('UIBlurEffect').call('effectWithStyle:',glass?16:2);
-  const bg=make('UIVisualEffectView').call('initWithEffect:',effect);
-  bg.call('setFrame:',[0,0,w,h]);view.addSubview_(bg);
-  if(glass){
-    const shine=block('UIView',[1,1,w-2,h-2]);shine.layer().call('setCornerRadius:',radius-1);
-    shine.setBackgroundColor_(tint('whiteColor',0.10));view.addSubview_(shine);
-    const glint=block('UIView',[w*0.29,2,w*0.42,1]);glint.setBackgroundColor_(tint('whiteColor',0.65));view.addSubview_(glint);
-  }
+  surfaceBA(view,w,h,!glass);
   function caption(title,t,height,pt){
     const l=block('UILabel',[4,t,w-8,height]);l.setText_(String(title));l.setTextAlignment_(1);
     l.setFont_(cls('UIFont').call('systemFontOfSize:',pt));l.setTextColor_(color(glass?'labelColor':'whiteColor'));
@@ -501,7 +545,8 @@ function railBA(fav,page){
   });
   if(pages>1)key('⌄',h-90,()=>panelBA('fav',(page+1)%pages));
   key('+ Sửa',h-46,()=>{catalogBA=null;panelBA('edit',0);});
-  board={view,x,y,hits};++idleId;
+  board={view,x,y,hits,mode:'fav',page,pages};++idleId;
+  board.pan=gesture('UIPanGestureRecognizer','pan',ui.backdrop);
   ui.backdrop.addSubview_(view);ui.backdrop.call('setAlpha:',1);ui.handle.setHidden_(true);
 }
 '''
