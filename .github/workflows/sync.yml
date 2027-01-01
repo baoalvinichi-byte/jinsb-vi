@@ -1,18 +1,18 @@
-name: JinSB tiếng Việt
+name: JinSB tiếng Việt V2
 on:
   schedule:
     - cron: '17 5,11,17,23 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/sync.yml', 'sync.py']
+    paths: ['.github/workflows/sync.yml', 'sync.py', 'v2.py', 'terms-vi.json']
 permissions:
   contents: write
 concurrency: jinsb-vi-sync
 jobs:
   sync:
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
         with:
@@ -21,19 +21,27 @@ jobs:
         with:
           python-version: '3.11'
       - name: Đồng bộ và Việt hóa danh mục
-        run: python sync.py
+        run: |
+          python -m pip install --only-binary=:all: tree-sitter==0.25.2 tree-sitter-javascript==0.25.0 pypinyin==0.55.0
+          python -u v2.py
+          python - <<'PY'
+          import json,hashlib,pathlib
+          for row in json.load(open('repo.json'))['packages']:
+              if row['version'].endswith('-vi2'):
+                  blob=pathlib.Path('vi2',row['sha256']+'.json').read_bytes()
+                  package=json.loads(blob)
+                  assert hashlib.sha256(blob).hexdigest()==row['sha256']
+                  assert row['file'].endswith('/vi2/'+row['sha256']+'.json')
+                  assert package['id']==row['id'] and package['version']==row['version']
+          PY
       - name: Cập nhật nguồn JinSB nếu có thay đổi
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- repo.json source-state.json
+          git add -- repo.json source-state.json vi-memory.json vi-pending.json vi2/
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Cập nhật danh mục JinSB tiếng Việt'
           gh auth setup-git
           git push origin HEAD:main
-      - name: Thử dịch câu mẫu khi cài đặt hoặc chạy thủ công
-        if: github.event_name != 'schedule'
-        run: |
-          python -c 'import sync; print(sync.translate("在锁定屏幕上显示天气和日期。"))'
