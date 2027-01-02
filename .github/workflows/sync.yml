@@ -5,12 +5,14 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/sync.yml', 'sync.py', 'v2.py', 'terms-vi.json']
+    paths: ['.github/workflows/sync.yml', 'catalog_vi.py', 'sync.py', 'v2.py', 'terms-vi.json']
 permissions:
-  contents: write
+  contents: read
 concurrency: jinsb-vi-sync
 jobs:
-  sync:
+  prepare:
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
     runs-on: ubuntu-24.04
     timeout-minutes: 55
     steps:
@@ -20,20 +22,64 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Đồng bộ và Việt hóa danh mục
-        run: |
-          python -m pip install --only-binary=:all: tree-sitter==0.25.2 tree-sitter-javascript==0.25.0 pypinyin==0.55.0
-          python -u v2.py
-          python - <<'PY'
-          import json,hashlib,pathlib
-          for row in json.load(open('repo.json'))['packages']:
-              if row['version'].endswith('-vi2'):
-                  blob=pathlib.Path('vi2',row['sha256']+'.json').read_bytes()
-                  package=json.loads(blob)
-                  assert hashlib.sha256(blob).hexdigest()==row['sha256']
-                  assert row['file'].endswith('/vi2/'+row['sha256']+'.json')
-                  assert package['id']==row['id'] and package['version']==row['version']
-          PY
+      - run: python -m pip install --only-binary=:all: tree-sitter==0.25.2 tree-sitter-javascript==0.25.0 pypinyin==0.55.0
+      - id: plan
+        run: python -u catalog_vi.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: words
+          path: words.json
+          retention-days: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snapshot
+          path: |
+            source.zip
+            seed.json
+          retention-days: 1
+  translate:
+    needs: prepare
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --only-binary=:all: tree-sitter==0.25.2 tree-sitter-javascript==0.25.0 pypinyin==0.55.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: words
+      - run: python -u catalog_vi.py translate ${{ matrix.part }} ${{ strategy.job-total }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: part-*.json
+          retention-days: 1
+  publish:
+    needs: translate
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --only-binary=:all: tree-sitter==0.25.2 tree-sitter-javascript==0.25.0 pypinyin==0.55.0
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+      - run: python -u catalog_vi.py publish
       - name: Cập nhật nguồn JinSB nếu có thay đổi
         env:
           GH_TOKEN: ${{ github.token }}
