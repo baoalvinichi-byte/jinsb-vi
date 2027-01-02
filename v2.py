@@ -284,7 +284,7 @@ def add_bao(doc,state):
     check(sha(data)==upstream,'PullOver base mismatch')
     p=json.loads(data)
     check(p['id']=='com.johndie.pulloverpro' and key not in state,'Duplicate package')
-    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.5.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Tìm nhanh ứng dụng không dấu. Tuỳ chỉnh chạm đơn và chạm kép cho tay nắm và biểu tượng. Tay nắm thu gọn từ 10 × 20 điểm. Lọc tiện ích hệ thống và trượt trang theo ngón tay. Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + Sửa để chọn ứng dụng, vuốt ngang để chuyển trang. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
+    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.6.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Tìm nhanh ứng dụng không dấu. Tuỳ chỉnh chạm đơn và chạm kép cho tay nắm và biểu tượng. Tay nắm thu gọn từ 10 × 20 điểm. Lọc tiện ích hệ thống và trượt trang theo ngón tay. Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + để chọn ứng dụng, vuốt ngang để chuyển trang. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
     opts=[]
     def opt(k,t,d,*a):
         q=dict(key=k,title=t,default=d)
@@ -292,7 +292,7 @@ def add_bao(doc,state):
         elif len(a)==1:q.update(kind='choice',options=a[0])
         else:q.update(kind='slider',min=a[0],max=a[1],step=a[2])
         opts.append(q)
-    opts.append(dict(kind='note',title='Chỉ bật một bản PullOver. Chạm + Sửa, vuốt trái hoặc phải để đổi trang, chọn biểu tượng rồi nhấn Xong. Tắt Cửa sổ nổi để mở toàn màn hình. Vuốt tắt JinSB sẽ dừng tiện ích.'))
+    opts.append(dict(kind='note',title='Chỉ bật một bản PullOver. Chạm +, vuốt trái hoặc phải để đổi trang, chọn biểu tượng rồi nhấn Xong. Tắt Cửa sổ nổi để mở toàn màn hình. Vuốt tắt JinSB sẽ dừng tiện ích.'))
     opt('floatBA','Cửa sổ nổi trên ứng dụng khác',True)
     opt('widthBA','Chiều rộng cửa sổ (%)',80,60,90,5)
     opt('showSystemBA','Hiện thêm ứng dụng hệ thống',False)
@@ -300,9 +300,13 @@ def add_bao(doc,state):
     opt('miniW','Chiều rộng khi thu gọn (điểm)',44,10,48,2)
     opt('miniH','Chiều cao khi thu gọn (điểm)',54,20,72,2)
     opt('idleIcon','Biểu tượng tay nắm khi nghỉ','Lưới nhiều màu',['Lưới nhiều màu','Ứng dụng ghim đầu tiên','Ứng dụng vừa mở'])
-    opt('glassTint','Độ tối của kính Dock (%)',18,0,60,2)
+    opt('glassTint','Độ tối của kính Dock (%)',18,0,100,1)
     opts.append(dict(kind='note',title='Giữ biểu tượng trên thanh dọc rồi kéo lên hoặc xuống để đổi thứ tự. Thả ở nút chuyển trang để chuyển sang trang bên cạnh. Khi đóng danh sách, thời gian chờ thu gọn được tính lại.'))
-    opt('dockSize','Cỡ biểu tượng thanh dọc',60,44,76,2)
+    opt('dockSize','Cỡ gốc biểu tượng (điểm)',60,44,76,2)
+    opt('scaleRail','Cỡ biểu tượng thanh dọc (%)',100,10,100,1)
+    for k,t in [('railIn','Hiệu ứng mở Dock'),('railOut','Hiệu ứng thu Dock')]:
+        opt(k,t,'Trượt và thu phóng',['Trượt và thu phóng','Trượt','Thu phóng','Mờ dần','Không hiệu ứng'])
+    opt('railTime','Thời gian hiệu ứng (ms)',180,80,450,10)
     opt('glass','Liquid Glass cho toàn bộ bảng nổi',True)
     opt('tintBA','Màu tay nắm','Tự động',['Tự động','Xanh dương','Đỏ','Tím','Xanh lá'])
     opt('alphaBA','Độ đậm tay nắm (%)',90,25,100,5)
@@ -312,9 +316,9 @@ def add_bao(doc,state):
     opt('iconTwoBA','Biểu tượng · Chạm hai lần',taps[1],taps)
     opt('gripOneBA','Tay nắm · Chạm một lần',actions[0],actions+['Tìm ứng dụng'])
     opt('gripTwoBA','Tay nắm · Chạm hai lần','Tắt',['Tắt']+actions+['Tìm ứng dụng'])
-    opts.append(dict(kind='note',title='Trong + Sửa, chạm Tìm ứng dụng rồi gõ không dấu. Chạm kết quả để ghim hoặc bỏ ghim. Tắt chạm hai lần trên tay nắm để chạm một lần phản hồi ngay. Bật Cửa sổ nổi để dùng chế độ này.'))
-    opt('holdBA','Nhấn giữ','Kéo để chọn',['Kéo để chọn']+actions)
-    opt('swipeBA','Vuốt ngang','Mở ứng dụng đã ghim',actions)
+    opts.append(dict(kind='note',title='Trong +, chạm Tìm ứng dụng rồi gõ không dấu. Chạm kết quả để ghim hoặc bỏ ghim. Tắt chạm hai lần trên tay nắm để chạm một lần phản hồi ngay. Bật Cửa sổ nổi để dùng chế độ này.'))
+    opt('holdBA','Nhấn giữ','Kéo để chọn',['Kéo để chọn']+actions+['Không làm gì'])
+    opt('swipeBA','Vuốt ngang','Mở ứng dụng đã ghim',actions+['Không làm gì'])
     titles={'recentApps':'Số ứng dụng gần đây','quickSwitchScale':'Độ phóng đại khi kéo chọn','hideLabels':'Ẩn tên ứng dụng','leftHanded':'Đặt tay nắm bên trái','darkHandle':'Tay nắm tối màu','closeOnHome':'Đóng cửa sổ khi về màn hình chính','hideInLandscape':'Ẩn khi xoay ngang','haptics':'Rung phản hồi','aboveKeyboard':'Đưa tay nắm lên trên bàn phím','autoNub':'Tự thu gọn tay nắm','autoNubTime':'Chờ trước khi thu gọn (giây)'}
     for q in p['prefs']:
         if q.get('key') in titles:opts.append(dict(q,title=titles[q['key']]))
@@ -326,7 +330,7 @@ def add_bao(doc,state):
         check(s.count(a)==1,'UI base mismatch: '+a[:38])
         s=s.replace(a,b)
     sub('com.johndie.pullover.jinsb',key+'.settings')
-    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.5.0-BA";')
+    sub('const VERSION = "1.1.2-zh1";', 'const VERSION = "1.6.0-BA";')
     sub(r'把快速切换的应用\n拖到这里打开','Kéo biểu tượng vào đây\\nđể mở toàn màn hình')
     sub('打开 ','Mở ')
     sub('这个应用没能启动。请先打开它一次，再拉出来悬浮。','Không thể khởi chạy. Hãy mở ứng dụng một lần rồi thử lại.')
@@ -357,10 +361,11 @@ function chooseBA(app,full){
     sub('if (open) close(); else show();','tapBA();')
     sub('else if (name === "backdrop") close();','else if (name === "backdrop") hitBA(recognizer);')
     sub('if (step === 1) showMenu();', '''if (step === 1) {
+    if(pref('holdBA')==='Không làm gì')return;
     dismissBA(); if(open)return;
     if(pref('holdBA')==='Kéo để chọn')showMenu();else actionBA(pref('holdBA'));
   }''')
-    sub('const sideways = open ||', 'dismissBA(); const sideways = open ||')
+    sub('const sideways = open ||', "if(pref('swipeBA')==='Không làm gì'&&Math.abs(speed[0])>Math.abs(speed[1]))return true; dismissBA(); const sideways = open ||")
     sub('  if (!drag.sideways) {', '''  if(drag.sideways&&!open&&(!pref('floatBA')||pref('swipeBA')!=='Mở ứng dụng đã ghim')){
     if(ended||cancelled){drag=null;if(ended&&moved[0]*(left()?1:-1)>24)actionBA(pref('swipeBA'));else startIdle();}return true;
   }
@@ -513,7 +518,7 @@ function surfaceBA(view,w,h,dark,rail){
   view.addSubview_(bg);
   if(pref('glass')){
     const layer=make('UIView').call('initWithFrame:',[0,0,w,h]);
-    layer.setBackgroundColor_(color('blackColor').call('colorWithAlphaComponent:',rail?clamp(Number(pref('glassTint')??18),0,60)/100:dark?0.38:0.12));
+    layer.setBackgroundColor_(color('blackColor').call('colorWithAlphaComponent:',rail?clamp(Number(pref('glassTint')??18),0,100)/100:dark?0.38:0.12));
     layer.setUserInteractionEnabled_(false);view.addSubview_(layer);
     const edge=make('UIView').call('initWithFrame:',[w*0.20,2,w*0.6,1]);
     edge.setBackgroundColor_(color('whiteColor').call('colorWithAlphaComponent:',0.55));view.addSubview_(edge);
@@ -678,13 +683,13 @@ function panelBA(mode,page){
   }
   function button(text,l,t,w,fn){label(text,[l,t,w,46],16,'systemTealColor');hits.push([l,t,w,46,fn]);}
   label(edit?'Chọn ứng dụng':recent?'Gần đây':'Yêu thích',[14,6,width-110,40],19);
-  button(edit?'Xong':'+ Sửa',width-94,3,86,()=>edit&&!fav.some(id=>!!iconBA(id))?dismissBA():panelBA(edit?'fav':'edit',0));
+  button(edit?'Xong':'+',width-94,3,86,()=>edit&&!fav.some(id=>!!iconBA(id))?dismissBA():panelBA(edit?'fav':'edit',0));
   if(edit){
     const field=make('UIView').call('initWithFrame:',[13,50,width-26,39]);field.layer().call('setCornerRadius:',13);
     field.setBackgroundColor_(color('whiteColor').call('colorWithAlphaComponent:',0.16));view.addSubview_(field);
     label('🔍  Tìm ứng dụng',[14,50,width-28,39],16);hits.push([8,49,width-16,44,searchBA]);
   }
-  if(!list.length)label(edit?'Không có ứng dụng có biểu tượng':'Nhấn + Sửa để chọn ứng dụng',[12,edit?98:52,width-24,rh],15);
+  if(!list.length)label(edit?'Không có ứng dụng có biểu tượng':'Nhấn + để chọn ứng dụng',[12,edit?98:52,width-24,rh],15);
   function makeGrid(items,active){
     const grid=make('UIView').call('initWithFrame:',[0,0,width,height]);
     grid.setUserInteractionEnabled_(false);
@@ -715,6 +720,7 @@ function hitBA(r){
   dismissBA();
 }
 function actionBA(v){
+  if(v==='Không làm gì')return;
   if(v==='Chọn ứng dụng'){catalogBA=null;return panelBA('edit',0);}
   if(v==='Mở ứng dụng đã ghim')return chooseBA(pinned);
   if(v==='Thu gọn')return setNubbed(true);
@@ -756,12 +762,13 @@ function iconTapBA(app){
   });
 }
 function railBA(fav,page){
-  const signature=JSON.stringify([fav,page||0,shownY,W,H,left()]);
+  const signature=JSON.stringify([fav,page||0,shownY,W,H,left(),pref('scaleRail'),pref('glassTint'),pref('dockSize'),pref('hideLabels'),pref('glass')]);
   if(savedRailBA&&savedRailBA.signature===signature){const cached=savedRailBA;savedRailBA=null;return presentRailBA(cached);}
   clearRailBA();
   if(!fav.length)return panelBA('edit',0);
-  const d=clamp(Number(pref('dockSize'))||60,44,76), w=d+20;
-  const showName=!pref('hideLabels'),row=d+(showName?27:12);
+  const base=clamp(Number(pref('dockSize'))||60,44,76);
+  const d=base*clamp(Number(pref('scaleRail'))||100,10,100)/100,w=Math.max(52,d+20);
+  const showName=!pref('hideLabels'),row=Math.max(44,d+(showName?27:12));
   const room=H-126,cap=Math.max(1,Math.floor((room-54)/row));
   const per=fav.length>cap?Math.max(1,Math.floor((room-144)/row)):cap;
   const pages=Math.ceil(fav.length/per);
@@ -788,17 +795,17 @@ function railBA(fav,page){
     l.setFont_(cls('UIFont').call('systemFontOfSize:',pt));l.setTextColor_(color('whiteColor'));
     l.setAdjustsFontSizeToFitWidth_(true);l.call('setMinimumScaleFactor:',0.7);(parent||view).addSubview_(l);
   }
-  function key(title,t,fn){caption(title,t,44,15);hits.push([0,t,w,44,fn]);}
+  function key(title,t,fn){caption(title,t,44,title==='+'?29:15);hits.push([0,t,w,44,fn]);}
   if(pages>1)key('⌃ '+(page+1)+'/'+pages,6,()=>panelBA('fav',(page+pages-1)%pages));
   ids.forEach((id,i)=>{
-    const t=top+i*row,cell=block('UIView',[0,t,w,row]),icon=block('UIImageView',[10,5,d,d]);
+    const t=top+i*row,cell=block('UIView',[0,t,w,row]),icon=block('UIImageView',[(w-d)/2,(row-d-(showName?18:0))/2,d,d]);
     cells.push(cell);view.addSubview_(cell);
     icon.setContentMode_(1);icon.setImage_(images.get(id));cell.addSubview_(icon);
-    if(showName)caption(appName(id),d+5,18,11,cell);
+    if(showName)caption(appName(id),(row+d-18)/2,18,11,cell);
     hits.push([0,t,w,row,()=>iconTapBA(id)]);
   });
   if(pages>1)key('⌄',h-90,()=>panelBA('fav',(page+1)%pages));
-  key('+ Sửa',h-46,()=>{catalogBA=null;panelBA('edit',0);});
+  key('+',h-46,()=>{catalogBA=null;panelBA('edit',0);});
   ui.backdrop.addSubview_(view);
   presentRailBA({view,x,y,hits,mode:'fav',page,pages,cells,ids,top,row,per,fav,w,h,signature});
 }
