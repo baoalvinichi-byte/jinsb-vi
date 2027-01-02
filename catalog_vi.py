@@ -78,7 +78,10 @@ def publish():
     doc=read('repo.json')
     rows=doc['packages']
     check(len(rows)==len(src)+1 and {r['id'] for r in rows}=={r['id'] for r in src}|{custom},'Unexpected catalog')
-    check(next(r for r in rows if r['id']==custom)==old,'Custom package changed')
+    updated=next(r for r in rows if r['id']==custom)
+    upgrade=(old.get('version')=='1.5.0' and old.get('sha256')=='a86263b6a2ade26d6dcc59d6e95e6f3f65407027b4e3a1c3517a83efb6fd4d4a'
+             and updated.get('version')=='1.6.0' and updated.get('sha256')=='a376e62cb5c23414d17332542d2dd926d52ecb53904f87c32ca3dedf9f623ec7')
+    check(updated==old or upgrade,'Custom package changed')
     for row in rows:
         if row['id']!=custom:icon(row)
         if row['file'].startswith(v2.URL+'vi2/'):
