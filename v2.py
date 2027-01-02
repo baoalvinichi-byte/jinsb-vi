@@ -284,7 +284,7 @@ def add_bao(doc,state):
     check(sha(data)==upstream,'PullOver base mismatch')
     p=json.loads(data)
     check(p['id']=='com.johndie.pulloverpro' and key not in state,'Duplicate package')
-    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.6.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Tìm nhanh ứng dụng không dấu. Tuỳ chỉnh chạm đơn và chạm kép cho tay nắm và biểu tượng. Tay nắm thu gọn từ 10 × 20 điểm. Lọc tiện ích hệ thống và trượt trang theo ngón tay. Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + để chọn ứng dụng, vuốt ngang để chuyển trang. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
+    p.update(id=key,name='PullOver Pro Bảo Alvinichi',version='1.6.0',author='Bảo Alvinichi · c1d3r · Jond_ie',description='Hiệu ứng mở và thu Dock riêng, kính tối đến 100%, biểu tượng từ 10%. Tìm nhanh ứng dụng không dấu. Tuỳ chỉnh chạm đơn và chạm kép cho tay nắm và biểu tượng. Tay nắm thu gọn từ 10 × 20 điểm. Lọc tiện ích hệ thống và trượt trang theo ngón tay. Chạm tay nắm để xem ứng dụng đã ghim. Chạm biểu tượng một lần để mở cửa sổ, hai lần để mở toàn màn hình. Chạm + để chọn ứng dụng, vuốt ngang để chuyển trang. Tắt bản gốc trước khi dùng. Cần giữ JinSB chạy nền. Dựa trên PullOver Pro 1.1.2, GPL-3.0, sửa ngày 02/01/2027.')
     opts=[]
     def opt(k,t,d,*a):
         q=dict(key=k,title=t,default=d)
@@ -479,15 +479,36 @@ let savedRailBA=null;
 function clearRailBA(){
   if(savedRailBA){savedRailBA.view.removeFromSuperview();savedRailBA=null;}
 }
+function railMotionBA(b,opening,done){
+  const mode=pref(opening?'railIn':'railOut')||'Trượt và thu phóng';
+  const duration=clamp(Number(pref('railTime'))||180,80,450)/1000;
+  const slide=mode.startsWith('Trượt'),zoom=mode.includes('phóng');
+  const scale=zoom?0.68:1,dx=slide?(left()?-1:1)*(b.w+8):0;
+  const set=visible=>{
+    b.view.call('setTransform:',visible?[1,0,0,1,0,0]:[scale,0,0,scale,dx,0]);
+    b.view.call('setAlpha:',visible?1:0);
+  };
+  if(mode==='Không hiệu ứng'){set(opening);if(done)done();return;}
+  if(opening)set(false);
+  animate(duration,opening?2:1,()=>set(opening));
+  if(done)after(duration,done);
+}
+function closeRailBA(){
+  const b=board;if(!b||b.mode!=='fav')return dismissBA();
+  if(b.closing)return;
+  const token={};b.closing=token;++pendingTap;
+  railMotionBA(b,false,()=>{if(board===b&&b.closing===token)dismissBA();});
+}
 function presentRailBA(b){
+  b.closing=false;
   board=b;b.waiting=null;++idleId;
   b.hold=gesture('UILongPressGestureRecognizer','hold',ui.backdrop);
   b.hold.call('setMinimumPressDuration:',0.38);
   b.pan=gesture('UIPanGestureRecognizer','pan',ui.backdrop);
   b.view.setHidden_(false);
-  b.view.call('setTransform:',[0.94,0,0,0.94,left()?-14:14,0]);
+
   ui.handle.setHidden_(true);ui.backdrop.call('setAlpha:',1);
-  animate(0.16,2,()=>b.view.call('setTransform:',[1,0,0,1,0,0]));
+  railMotionBA(b,true);
 }
 function dismissBA(){
   ++pendingTap; lastTap=0;gripTimeBA=0;
@@ -714,10 +735,10 @@ function panelBA(mode,page){
   label((page||more)?'Vuốt ngang · Trang '+(page+1):'Chạm ra ngoài để đóng',[6,bottom,width-12,44],14);
 }
 function hitBA(r){
-  if(!board)return close();if(board.sort||board.sliding)return;
+  if(!board)return close();if(board.closing||board.sort||board.sliding)return;
   const p=r.call('locationInView:',ui.backdrop),a=p[0]-board.x,b=p[1]-board.y;
   for(const [x,y,w,h,fn] of board.hits)if(a>=x&&a<x+w&&b>=y&&b<y+h)return fn();
-  dismissBA();
+  closeRailBA();
 }
 function actionBA(v){
   if(v==='Không làm gì')return;
@@ -736,7 +757,7 @@ function gripActionBA(v){
 }
 function tapBA(){
   if(open)return close();
-  if(board)return dismissBA();
+  if(board)return closeRailBA();
   const one=pref('gripOneBA')||'Yêu thích',two=pref('gripTwoBA')||'Tắt',now=Date.now();
   if(two==='Tắt'||one===two)return gripActionBA(one);
   const token=++pendingTap;
@@ -746,8 +767,8 @@ function tapBA(){
 }
 function runIconBA(app,v){
   if(v==='Không làm gì')return;
+  if(v==='Đóng danh sách')return closeRailBA();
   dismissBA();
-  if(v==='Đóng danh sách')return;
   if(v==='Chọn ứng dụng'||v==='Gần đây')return actionBA(v);
   chooseBA(app,v==='Toàn màn hình');
 }
